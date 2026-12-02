@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-01 09:16:57",
-  "count": 0,
+  "updated_at": "2026-12-02 09:41:21",
+  "count": 2,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -45,9 +45,9 @@
         "清缴",
         "扩围"
       ],
-      "candidates": 26,
-      "hits": 0,
-      "status": "有候选未入库"
+      "candidates": 25,
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "CCER与碳信用",
@@ -117,7 +117,7 @@
         "能效",
         "重点行业"
       ],
-      "candidates": 15,
+      "candidates": 14,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -129,7 +129,7 @@
         "工业固废",
         "资源综合利用"
       ],
-      "candidates": 7,
+      "candidates": 6,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -165,9 +165,9 @@
         "电价",
         "辅助服务"
       ],
-      "candidates": 7,
-      "hits": 0,
-      "status": "有候选未入库"
+      "candidates": 9,
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "氢能",
@@ -214,7 +214,7 @@
         "回收体系",
         "废旧"
       ],
-      "candidates": 6,
+      "candidates": 5,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -325,7 +325,7 @@
         "合格评定",
         "认可规则"
       ],
-      "candidates": 7,
+      "candidates": 5,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -352,10 +352,12 @@
       },
       {
         "name": "国家发展改革委",
-        "count": 0,
-        "status": "△ 无独立对口发文",
-        "ids": [],
-        "note": "本月未检索到该部门单独发文"
+        "count": 1,
+        "status": "有独立发文",
+        "ids": [
+          1
+        ],
+        "note": ""
       },
       {
         "name": "工业和信息化部",
@@ -394,10 +396,12 @@
       },
       {
         "name": "商务部",
-        "count": 0,
-        "status": "△ 无独立对口发文",
-        "ids": [],
-        "note": "本月未检索到该部门单独发文"
+        "count": 1,
+        "status": "有独立发文",
+        "ids": [
+          2
+        ],
+        "note": ""
       }
     ],
     "regions": [
@@ -423,8 +427,11 @@
       },
       {
         "name": "国家",
-        "count": 0,
-        "ids": []
+        "count": 2,
+        "ids": [
+          1,
+          2
+        ]
       },
       {
         "name": "天津",
@@ -522,9 +529,11 @@
       },
       {
         "name": "全国碳市场",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          2
+        ],
+        "status": "有"
       },
       {
         "name": "CCER与碳信用",
@@ -582,9 +591,11 @@
       },
       {
         "name": "电力市场与煤电",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "status": "有"
       },
       {
         "name": "氢能",
@@ -688,13 +699,6 @@
       "last_publisher": ""
     },
     {
-      "name": "全国碳市场",
-      "last_title": "商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告",
-      "last_date": "2026-11-30",
-      "last_url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_81ee2b042e9a4f7d8f5be549e3721ee8.html",
-      "last_publisher": "商务部"
-    },
-    {
       "name": "CCER与碳信用",
       "last_title": "",
       "last_date": "",
@@ -758,13 +762,6 @@
       "last_publisher": ""
     },
     {
-      "name": "电力市场与煤电",
-      "last_title": "",
-      "last_date": "",
-      "last_url": "",
-      "last_publisher": ""
-    },
-    {
       "name": "氢能",
       "last_title": "",
       "last_date": "",
@@ -787,10 +784,10 @@
     },
     {
       "name": "再生资源回收利用",
-      "last_title": "商务部等9部门关于深入推进再生资源回收体系建设 促进回收行业高质量发展的意见",
-      "last_date": "2026-11-17",
-      "last_url": "https://www.mofcom.gov.cn/zcfb/gnmygl/art/2026/art_8d701b3fddbc403ca6ec3ede113ec0eb.html",
-      "last_publisher": "商务部"
+      "last_title": "",
+      "last_date": "",
+      "last_url": "",
+      "last_publisher": ""
     },
     {
       "name": "固体废物与危险废物",
@@ -801,10 +798,10 @@
     },
     {
       "name": "再制造（专项）",
-      "last_title": "",
-      "last_date": "",
-      "last_url": "",
-      "last_publisher": ""
+      "last_title": "云南省报废机动车回收拆解企业资质认定情况公示",
+      "last_date": "2026-11-16",
+      "last_url": "https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/tzgg/202611/t20261116_4384439.html",
+      "last_publisher": "云南省工业和信息化厅"
     },
     {
       "name": "废旧动力电池",
@@ -939,6 +936,10 @@
     {
       "item": "信息源：江西省工信厅",
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
+    },
+    {
+      "item": "1 条文件未在网页正文体现文号",
+      "status": "以正式文本为准，已逐条标注"
     }
   ],
   "sources": [
@@ -964,7 +965,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 163,
+      "candidates": 164,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -991,8 +992,8 @@
       "name": "国家发展改革委",
       "adapter": "html",
       "ok": true,
-      "candidates": 254,
-      "hit": 0,
+      "candidates": 257,
+      "hit": 2,
       "error": "",
       "group": "部委"
     },
@@ -1055,7 +1056,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 72,
-      "hit": 0,
+      "hit": 1,
       "error": "",
       "group": "部委"
     },
@@ -1063,7 +1064,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 233,
+      "candidates": 230,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1081,7 +1082,7 @@
       "name": "国家统计局",
       "adapter": "html",
       "ok": true,
-      "candidates": 86,
+      "candidates": 84,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1207,7 +1208,7 @@
       "name": "北京市经信局",
       "adapter": "html",
       "ok": true,
-      "candidates": 141,
+      "candidates": 142,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1270,7 +1271,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 66,
+      "candidates": 63,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1423,7 +1424,7 @@
       "name": "宁夏工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 138,
+      "candidates": 137,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1441,7 +1442,7 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 314,
+      "candidates": 315,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1794,11 +1795,67 @@
       "note": ""
     },
     {
-      "title": "商务部等9部门关于深入推进再生资源回收体系建设 促进回收行业高质量发展的意见",
-      "url": "https://www.mofcom.gov.cn/zcfb/gnmygl/art/2026/art_8d701b3fddbc403ca6ec3ede113ec0eb.html",
-      "date_hint": "2026-11-17",
-      "date": "2026-11-17",
-      "doc_no": "商流通发〔2026〕206号",
+      "title": "云南省报废机动车回收拆解企业资质认定情况公示",
+      "url": "https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/tzgg/202611/t20261116_4384439.html",
+      "date_hint": "2026-11-16",
+      "date": "2026-11-16",
+      "doc_no": "",
+      "publisher": "云南省工业和信息化厅",
+      "region": "云南",
+      "level": "地方",
+      "source": "云南省工信厅",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "再制造（专项）"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "拟通过报废机动车（含电动汽车）回收拆解企业资质认定，现予以公示"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准"
+    }
+  ],
+  "items": [
+    {
+      "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
+      "date_hint": "2026-12-01",
+      "date": "2026-12-01",
+      "doc_no": "发改办能源〔2026〕814号",
+      "publisher": "国家发展改革委",
+      "region": "国家",
+      "level": "部委",
+      "source": "国家发展改革委",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "电力市场与煤电"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "为加快建设全国统一电力市场体系，推动虚拟电厂常态化规模化参与电力市场，充分发挥虚拟电厂调节作用，我们制定了《虚拟电厂参与电力市场交易工作指引》"
+        },
+        {
+          "label": "其他要求",
+          "text": "国家能源局有关负责同志就《虚拟电厂参与电力市场交易工作指引》答记者问"
+        }
+      ],
+      "attach_only": false,
+      "note": "另有答记者问/解读（2026-12-01），可作口径参考：https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261201_1409188.html",
+      "no": 1,
+      "week": "第一周（1—10日）"
+    },
+    {
+      "title": "年甘草及甘草制品出口配额招标公告",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_13545dbf2f66445691eb241a663ff3c6.html",
+      "date_hint": "2026-12-01",
+      "date": "2026-12-01",
+      "doc_no": "",
       "publisher": "商务部",
       "region": "国家",
       "level": "部委",
@@ -1806,33 +1863,26 @@
       "nature": "正式发文",
       "type": "",
       "domains": [
-        "再生资源回收利用"
+        "全国碳市场"
       ],
       "points": [
         {
-          "label": "奖惩监管",
-          "text": "一视同仁支持各类所有制经营主体在回收体系建设中发挥作用，不得排除民营企业、中小企业、个体工商户参与"
-        },
-        {
-          "label": "目标任务",
-          "text": "地方各级人民政府商务主管部门牵头，相关部门分工协作履行行业管理职责，因地制宜运用典型回收模式，共同抓好再生资源回收重点任务"
-        },
-        {
-          "label": "适用范围",
-          "text": "深入推进城市一刻钟便民生活圈建设，补齐社区网点短板，将再生资源回收纳入基本保障类便民服务范围"
+          "label": "其他要求",
+          "text": "如果在最低中标价位的企业投标数量之和超过剩余配额数量时，此价位的企业按其投标数量比例分配剩余配额"
         },
         {
           "label": "其他要求",
-          "text": "鼓励回收企业在综合考虑大件家具类型规格、楼层高度、有无电梯等因素基础上，提供大件废旧家具上门回收清运服务"
+          "text": "流通企业所采购货物必须是来自符合上述第（二）款要求的生产企业"
         },
         {
           "label": "其他要求",
-          "text": "支持回收企业加强与物业服务企业合作，开展大件废旧家具回收"
+          "text": "凡满足甘草及甘草制品出口配额投标企业资质标准的企业均可申请参加资格审核"
         }
       ],
       "attach_only": false,
-      "note": ""
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 2,
+      "week": "第一周（1—10日）"
     }
-  ],
-  "items": []
+  ]
 }
