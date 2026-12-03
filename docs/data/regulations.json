@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-02 09:41:21",
-  "count": 2,
+  "updated_at": "2026-12-03 09:59:41",
+  "count": 3,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -45,7 +45,7 @@
         "清缴",
         "扩围"
       ],
-      "candidates": 25,
+      "candidates": 26,
       "hits": 1,
       "status": "有新增"
     },
@@ -117,7 +117,7 @@
         "能效",
         "重点行业"
       ],
-      "candidates": 14,
+      "candidates": 13,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -130,8 +130,8 @@
         "资源综合利用"
       ],
       "candidates": 6,
-      "hits": 0,
-      "status": "有候选未入库"
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "绿证",
@@ -227,8 +227,8 @@
         "危废"
       ],
       "candidates": 6,
-      "hits": 0,
-      "status": "有候选未入库"
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "再制造（专项）",
@@ -412,8 +412,10 @@
       },
       {
         "name": "云南",
-        "count": 0,
-        "ids": []
+        "count": 1,
+        "ids": [
+          3
+        ]
       },
       {
         "name": "北京",
@@ -573,9 +575,11 @@
       },
       {
         "name": "工业节能与综合利用",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          3
+        ],
+        "status": "有"
       },
       {
         "name": "绿证",
@@ -623,9 +627,11 @@
       },
       {
         "name": "固体废物与危险废物",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          3
+        ],
+        "status": "有"
       },
       {
         "name": "再制造（专项）",
@@ -741,13 +747,6 @@
       "last_publisher": "福建省工业和信息化厅"
     },
     {
-      "name": "工业节能与综合利用",
-      "last_title": "关于自治区工业固体废物资源综合利用评价情况的公示",
-      "last_date": "2026-11-24",
-      "last_url": "https://gxt.xinjiang.gov.cn/gxt/tzgg/202611/f2e15443229f4570bbccadb9bc8c7eef.shtml",
-      "last_publisher": "新疆维吾尔自治区工业和信息化厅"
-    },
-    {
       "name": "绿证",
       "last_title": "",
       "last_date": "",
@@ -770,10 +769,10 @@
     },
     {
       "name": "可再生能源与储能",
-      "last_title": "",
-      "last_date": "",
-      "last_url": "",
-      "last_publisher": ""
+      "last_title": "关于印发《“十五五”新型储能实施方案》的通知",
+      "last_date": "2026-11-13",
+      "last_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261113_1408810.html",
+      "last_publisher": "国家发展改革委"
     },
     {
       "name": "循环经济",
@@ -788,13 +787,6 @@
       "last_date": "",
       "last_url": "",
       "last_publisher": ""
-    },
-    {
-      "name": "固体废物与危险废物",
-      "last_title": "关于自治区工业固体废物资源综合利用评价情况的公示",
-      "last_date": "2026-11-24",
-      "last_url": "https://gxt.xinjiang.gov.cn/gxt/tzgg/202611/f2e15443229f4570bbccadb9bc8c7eef.shtml",
-      "last_publisher": "新疆维吾尔自治区工业和信息化厅"
     },
     {
       "name": "再制造（专项）",
@@ -938,7 +930,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "1 条文件未在网页正文体现文号",
+      "item": "2 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -965,7 +957,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 164,
+      "candidates": 166,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -1001,9 +993,9 @@
       "name": "工业和信息化部",
       "adapter": "browser",
       "ok": true,
-      "candidates": 5,
+      "candidates": 4,
       "hit": 0,
-      "error": "",
+      "error": "Error: Page.content: Unable to retrieve content because the page is",
       "group": "部委"
     },
     {
@@ -1056,7 +1048,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 72,
-      "hit": 1,
+      "hit": 2,
       "error": "",
       "group": "部委"
     },
@@ -1064,7 +1056,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 230,
+      "candidates": 235,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1082,7 +1074,7 @@
       "name": "国家统计局",
       "adapter": "html",
       "ok": true,
-      "candidates": 84,
+      "candidates": 81,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1271,7 +1263,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 63,
+      "candidates": 64,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1424,7 +1416,7 @@
       "name": "宁夏工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 137,
+      "candidates": 129,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1434,7 +1426,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 121,
-      "hit": 0,
+      "hit": 1,
       "error": "",
       "group": "地方"
     },
@@ -1460,7 +1452,7 @@
       "name": "福建省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 182,
+      "candidates": 187,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1618,26 +1610,6 @@
           "text": "以单位名义反映情况的，请提供真实单位名称（加盖公章）、联系人、联系方式和反映事项书面证明材料等"
         }
       ],
-      "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准"
-    },
-    {
-      "title": "关于自治区工业固体废物资源综合利用评价情况的公示",
-      "url": "https://gxt.xinjiang.gov.cn/gxt/tzgg/202611/f2e15443229f4570bbccadb9bc8c7eef.shtml",
-      "date_hint": "2026-11-24",
-      "date": "2026-11-24",
-      "doc_no": "",
-      "publisher": "新疆维吾尔自治区工业和信息化厅",
-      "region": "新疆",
-      "level": "地方",
-      "source": "新疆工信厅",
-      "nature": "公示/名单",
-      "type": "",
-      "domains": [
-        "工业节能与综合利用",
-        "固体废物与危险废物"
-      ],
-      "points": [],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准"
     },
@@ -1817,6 +1789,25 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准"
+    },
+    {
+      "title": "关于印发《“十五五”新型储能实施方案》的通知",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261113_1408810.html",
+      "date_hint": "2026-11-13",
+      "date": "2026-11-13",
+      "doc_no": "发改能源〔2026〕1565号",
+      "publisher": "国家发展改革委",
+      "region": "国家",
+      "level": "部委",
+      "source": "国家发展改革委",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "可再生能源与储能"
+      ],
+      "points": [],
+      "attach_only": true,
+      "note": "正文以 PDF/OFD 附件发布，无网页正文可摘抄"
     }
   ],
   "items": [
@@ -1852,8 +1843,8 @@
     },
     {
       "title": "年甘草及甘草制品出口配额招标公告",
-      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_13545dbf2f66445691eb241a663ff3c6.html",
-      "date_hint": "2026-12-01",
+      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_84c259fdd0e544e7be49084092f59ed8.html",
+      "date_hint": "",
       "date": "2026-12-01",
       "doc_no": "",
       "publisher": "商务部",
@@ -1882,6 +1873,28 @@
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
       "no": 2,
+      "week": "第一周（1—10日）"
+    },
+    {
+      "title": "云南省工业和信息化厅关于废止清洁生产和工业固体废物资源综合利用评价 等3个文件的通知",
+      "url": "https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/tzgg/202612/t20261202_4395990.html",
+      "date_hint": "2026-12-02",
+      "date": "2026-12-02",
+      "doc_no": "",
+      "publisher": "云南省工业和信息化厅",
+      "region": "云南",
+      "level": "地方",
+      "source": "云南省工信厅",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "工业节能与综合利用",
+        "固体废物与危险废物"
+      ],
+      "points": [],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 3,
       "week": "第一周（1—10日）"
     }
   ]
