@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-03 09:59:41",
-  "count": 3,
+  "updated_at": "2026-12-04 09:59:24",
+  "count": 5,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -92,7 +92,7 @@
         "绿色供应链",
         "绿色设计"
       ],
-      "candidates": 11,
+      "candidates": 9,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -117,7 +117,7 @@
         "能效",
         "重点行业"
       ],
-      "candidates": 13,
+      "candidates": 12,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -177,9 +177,9 @@
         "加氢站",
         "氢燃料"
       ],
-      "candidates": 2,
-      "hits": 0,
-      "status": "有候选未入库"
+      "candidates": 4,
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "可再生能源与储能",
@@ -214,7 +214,7 @@
         "回收体系",
         "废旧"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -226,7 +226,7 @@
         "固废",
         "危废"
       ],
-      "candidates": 6,
+      "candidates": 7,
       "hits": 1,
       "status": "有新增"
     },
@@ -239,9 +239,9 @@
         "五大总成",
         "再制造件"
       ],
-      "candidates": 3,
-      "hits": 0,
-      "status": "有候选未入库"
+      "candidates": 5,
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "废旧动力电池",
@@ -412,9 +412,10 @@
       },
       {
         "name": "云南",
-        "count": 1,
+        "count": 2,
         "ids": [
-          3
+          3,
+          4
         ]
       },
       {
@@ -447,8 +448,10 @@
       },
       {
         "name": "山东",
-        "count": 0,
-        "ids": []
+        "count": 1,
+        "ids": [
+          5
+        ]
       },
       {
         "name": "山西",
@@ -603,9 +606,11 @@
       },
       {
         "name": "氢能",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          5
+        ],
+        "status": "有"
       },
       {
         "name": "可再生能源与储能",
@@ -635,9 +640,11 @@
       },
       {
         "name": "再制造（专项）",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          4
+        ],
+        "status": "有"
       },
       {
         "name": "废旧动力电池",
@@ -761,13 +768,6 @@
       "last_publisher": ""
     },
     {
-      "name": "氢能",
-      "last_title": "",
-      "last_date": "",
-      "last_url": "",
-      "last_publisher": ""
-    },
-    {
       "name": "可再生能源与储能",
       "last_title": "关于印发《“十五五”新型储能实施方案》的通知",
       "last_date": "2026-11-13",
@@ -787,13 +787,6 @@
       "last_date": "",
       "last_url": "",
       "last_publisher": ""
-    },
-    {
-      "name": "再制造（专项）",
-      "last_title": "云南省报废机动车回收拆解企业资质认定情况公示",
-      "last_date": "2026-11-16",
-      "last_url": "https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/tzgg/202611/t20261116_4384439.html",
-      "last_publisher": "云南省工业和信息化厅"
     },
     {
       "name": "废旧动力电池",
@@ -930,7 +923,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "2 条文件未在网页正文体现文号",
+      "item": "4 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -957,7 +950,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 166,
+      "candidates": 165,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -995,7 +988,7 @@
       "ok": true,
       "candidates": 4,
       "hit": 0,
-      "error": "Error: Page.content: Unable to retrieve content because the page is",
+      "error": "",
       "group": "部委"
     },
     {
@@ -1038,7 +1031,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 545,
+      "candidates": 543,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1056,7 +1049,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 235,
+      "candidates": 237,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1263,7 +1256,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 64,
+      "candidates": 65,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1273,7 +1266,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 68,
-      "hit": 0,
+      "hit": 2,
       "error": "RuntimeError: HTTP 200, 296B",
       "group": "地方"
     },
@@ -1425,8 +1418,8 @@
       "name": "云南省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 121,
-      "hit": 1,
+      "candidates": 122,
+      "hit": 4,
       "error": "",
       "group": "地方"
     },
@@ -1434,7 +1427,7 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 315,
+      "candidates": 317,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1452,7 +1445,7 @@
       "name": "福建省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 187,
+      "candidates": 188,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1562,30 +1555,6 @@
         "绿色工厂与绿色制造"
       ],
       "points": [],
-      "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准"
-    },
-    {
-      "title": "关于2026年度第二批省绿色工厂名单的公示",
-      "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_4984926.html",
-      "date_hint": "",
-      "date": "2026-11-25",
-      "doc_no": "",
-      "publisher": "广东省工业和信息化厅",
-      "region": "广东",
-      "level": "地方",
-      "source": "广东省工信厅",
-      "nature": "公示/名单",
-      "type": "",
-      "domains": [
-        "绿色工厂与绿色制造"
-      ],
-      "points": [
-        {
-          "label": "其他要求",
-          "text": "以单位名义反映情况的，请提供真实单位名称（加盖公章）、联系人、联系方式和反映事项书面证明材料等"
-        }
-      ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准"
     },
@@ -1808,6 +1777,25 @@
       "points": [],
       "attach_only": true,
       "note": "正文以 PDF/OFD 附件发布，无网页正文可摘抄"
+    },
+    {
+      "title": "国家能源局有关负责同志就《“十五五”新型储能实施方案》答记者问",
+      "url": "http://www.nea.gov.cn/home/zcfg/20261113/6a2b2141529448ddb8650df1784abe73/c.html",
+      "date_hint": "2026-11-13",
+      "date": "2026-11-13",
+      "doc_no": "",
+      "publisher": "国家能源局",
+      "region": "国家",
+      "level": "部委",
+      "source": "国家能源局",
+      "nature": "政策动态",
+      "type": "",
+      "domains": [
+        "可再生能源与储能"
+      ],
+      "points": [],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准"
     }
   ],
   "items": [
@@ -1891,10 +1879,62 @@
         "工业节能与综合利用",
         "固体废物与危险废物"
       ],
-      "points": [],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "‌按照省人大常委会2026年6月24日《生态环境法典涉及地方性法规等规范性文件集中清理工作推进会会议纪要》工作要求，"
+        }
+      ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
       "no": 3,
+      "week": "第一周（1—10日）"
+    },
+    {
+      "title": "云南省报废机动车回收拆解企业资质认定情况公示",
+      "url": "https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/tzgg/202612/t20261203_4396315.html",
+      "date_hint": "2026-12-03",
+      "date": "2026-12-03",
+      "doc_no": "",
+      "publisher": "云南省工业和信息化厅",
+      "region": "云南",
+      "level": "地方",
+      "source": "云南省工信厅",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "再制造（专项）"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "报废机动车（含电动汽车）回收拆解企业验收条件，拟通过报废机动车（含电动汽车）回收拆解企业资质认定，现予以公示"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 4,
+      "week": "第一周（1—10日）"
+    },
+    {
+      "title": "年度青岛市支持降低氢燃料电池汽车加氢成本补助资金拟支持项目公示",
+      "url": "http://gxj.qingdao.gov.cn/tzgg/202612/t20261203_10791618.shtml",
+      "date_hint": "2026-12-03",
+      "date": "2026-12-03",
+      "doc_no": "",
+      "publisher": "青岛市工业和信息化局",
+      "region": "山东",
+      "level": "地方",
+      "source": "青岛市工信局",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "氢能"
+      ],
+      "points": [],
+      "attach_only": true,
+      "note": "正文以 PDF/OFD 附件发布，无网页正文可摘抄；文号未在网页正文中体现，以正式文本为准",
+      "no": 5,
       "week": "第一周（1—10日）"
     }
   ]
