@@ -5,7 +5,7 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-05 09:01:09",
+  "updated_at": "2026-12-06 08:50:14",
   "count": 5,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
@@ -190,7 +190,7 @@
         "光伏",
         "风电"
       ],
-      "candidates": 28,
+      "candidates": 27,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -847,6 +847,10 @@
   ],
   "pending": [
     {
+      "item": "信息源：全国人大法律草案征求意见",
+      "status": "未采集成功（RuntimeError: HTTP 200, 45B）"
+    },
+    {
       "item": "信息源：国家法律法规数据库",
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
@@ -931,10 +935,10 @@
     {
       "name": "全国人大法律草案征求意见",
       "adapter": "api",
-      "ok": true,
-      "candidates": 5,
+      "ok": false,
+      "candidates": 0,
       "hit": 0,
-      "error": "",
+      "error": "RuntimeError: HTTP 200, 45B",
       "group": "顶层"
     },
     {
@@ -988,7 +992,7 @@
       "ok": true,
       "candidates": 2,
       "hit": 0,
-      "error": "",
+      "error": "Error: Page.content: Unable to retrieve content because the page is",
       "group": "部委"
     },
     {
