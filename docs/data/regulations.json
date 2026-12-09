@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-08 08:55:58",
-  "count": 7,
+  "updated_at": "2026-12-09 09:02:51",
+  "count": 8,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -31,7 +31,7 @@
         "双控",
         "碳排放强度"
       ],
-      "candidates": 3,
+      "candidates": 2,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -92,7 +92,7 @@
         "绿色供应链",
         "绿色设计"
       ],
-      "candidates": 10,
+      "candidates": 9,
       "hits": 1,
       "status": "有新增"
     },
@@ -104,9 +104,9 @@
         "近零碳",
         "零碳算力"
       ],
-      "candidates": 5,
-      "hits": 0,
-      "status": "有候选未入库"
+      "candidates": 7,
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "节能降碳",
@@ -129,7 +129,7 @@
         "工业固废",
         "资源综合利用"
       ],
-      "candidates": 6,
+      "candidates": 5,
       "hits": 1,
       "status": "有新增"
     },
@@ -226,7 +226,7 @@
         "固废",
         "危废"
       ],
-      "candidates": 7,
+      "candidates": 6,
       "hits": 1,
       "status": "有新增"
     },
@@ -501,9 +501,10 @@
       },
       {
         "name": "福建",
-        "count": 1,
+        "count": 2,
         "ids": [
-          7
+          7,
+          8
         ]
       },
       {
@@ -571,15 +572,17 @@
       },
       {
         "name": "零碳工厂与园区",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          7
+        ],
+        "status": "有"
       },
       {
         "name": "节能降碳",
         "count": 1,
         "ids": [
-          7
+          8
         ],
         "status": "有"
       },
@@ -738,13 +741,6 @@
       "last_date": "",
       "last_url": "",
       "last_publisher": ""
-    },
-    {
-      "name": "零碳工厂与园区",
-      "last_title": "北京市经济和信息化局关于组织开展北京市零碳工厂建设的通知",
-      "last_date": "2026-11-23",
-      "last_url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202611/t20261123_4955490.html",
-      "last_publisher": "北京市经济和信息化局"
     },
     {
       "name": "绿证",
@@ -920,7 +916,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "6 条文件未在网页正文体现文号",
+      "item": "7 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -947,7 +943,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 166,
+      "candidates": 168,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -1028,7 +1024,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 542,
+      "candidates": 543,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1046,7 +1042,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 231,
+      "candidates": 236,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1073,7 +1069,7 @@
       "name": "中国人民银行",
       "adapter": "html",
       "ok": true,
-      "candidates": 113,
+      "candidates": 114,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1190,7 +1186,7 @@
       "name": "北京市经信局",
       "adapter": "html",
       "ok": true,
-      "candidates": 142,
+      "candidates": 144,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1370,7 +1366,7 @@
       "name": "江门市工信局",
       "adapter": "html",
       "ok": true,
-      "candidates": 135,
+      "candidates": 136,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1424,7 +1420,7 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 318,
+      "candidates": 319,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1442,8 +1438,8 @@
       "name": "福建省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 189,
-      "hit": 2,
+      "candidates": 188,
+      "hit": 4,
       "error": "",
       "group": "地方"
     },
@@ -1951,6 +1947,27 @@
       "week": "第一周（1—10日）"
     },
     {
+      "title": "福建省工业和信息化厅关于2026年拟认定省级零碳工厂和近零碳工厂建设名单的公示",
+      "url": "https://gxt.fujian.gov.cn/zwgk/gsgg/202612/t20261207_7259770.htm",
+      "date_hint": "2026-12-07",
+      "date": "2026-12-07",
+      "doc_no": "",
+      "publisher": "福建省工业和信息化厅",
+      "region": "福建",
+      "level": "地方",
+      "source": "福建省工信厅",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "零碳工厂与园区"
+      ],
+      "points": [],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 7,
+      "week": "第一周（1—10日）"
+    },
+    {
       "title": "福建省工业和信息化厅关于组织开展工业领域重点企业碳排放核算及能效（碳效）诊断工作的通知",
       "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261207_7259305.htm",
       "date_hint": "2026-12-07",
@@ -1981,7 +1998,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 7,
+      "no": 8,
       "week": "第一周（1—10日）"
     }
   ]
