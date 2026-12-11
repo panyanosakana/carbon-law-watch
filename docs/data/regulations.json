@@ -5,7 +5,7 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-10 09:19:22",
+  "updated_at": "2026-12-11 09:12:41",
   "count": 8,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
@@ -104,7 +104,7 @@
         "近零碳",
         "零碳算力"
       ],
-      "candidates": 6,
+      "candidates": 5,
       "hits": 1,
       "status": "有新增"
     },
@@ -117,7 +117,7 @@
         "能效",
         "重点行业"
       ],
-      "candidates": 14,
+      "candidates": 13,
       "hits": 1,
       "status": "有新增"
     },
@@ -129,7 +129,7 @@
         "工业固废",
         "资源综合利用"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "hits": 1,
       "status": "有新增"
     },
@@ -202,9 +202,9 @@
         "大宗固废",
         "资源循环"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "hits": 0,
-      "status": "有候选未入库"
+      "status": "无候选"
     },
     {
       "name": "再生资源回收利用",
@@ -325,7 +325,7 @@
         "合格评定",
         "认可规则"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -864,10 +864,6 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "信息源：中国物资再生协会",
-      "status": "未采集成功（discover:RuntimeError; RuntimeError: ConnectTimeout）"
-    },
-    {
       "item": "信息源：天津市工信局",
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
@@ -955,7 +951,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 167,
+      "candidates": 168,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -1054,7 +1050,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 236,
+      "candidates": 237,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1072,7 +1068,7 @@
       "name": "国家统计局",
       "adapter": "html",
       "ok": true,
-      "candidates": 82,
+      "candidates": 81,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1081,7 +1077,7 @@
       "name": "中国人民银行",
       "adapter": "html",
       "ok": true,
-      "candidates": 114,
+      "candidates": 115,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1188,10 +1184,10 @@
     {
       "name": "中国物资再生协会",
       "adapter": "html",
-      "ok": false,
+      "ok": true,
       "candidates": 0,
       "hit": 0,
-      "error": "discover:RuntimeError; RuntimeError: ConnectTimeout",
+      "error": "",
       "group": "专项"
     },
     {
@@ -1261,7 +1257,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 66,
+      "candidates": 65,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1432,7 +1428,7 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 319,
+      "candidates": 320,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1450,7 +1446,7 @@
       "name": "福建省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 186,
+      "candidates": 185,
       "hit": 4,
       "error": "",
       "group": "地方"
