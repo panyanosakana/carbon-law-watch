@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-11 09:12:41",
-  "count": 8,
+  "updated_at": "2026-12-12 09:12:43",
+  "count": 10,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -92,9 +92,9 @@
         "绿色供应链",
         "绿色设计"
       ],
-      "candidates": 8,
-      "hits": 0,
-      "status": "有候选未入库"
+      "candidates": 10,
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "零碳工厂与园区",
@@ -129,7 +129,7 @@
         "工业固废",
         "资源综合利用"
       ],
-      "candidates": 4,
+      "candidates": 3,
       "hits": 1,
       "status": "有新增"
     },
@@ -165,7 +165,7 @@
         "电价",
         "辅助服务"
       ],
-      "candidates": 9,
+      "candidates": 10,
       "hits": 2,
       "status": "有新增"
     },
@@ -177,7 +177,7 @@
         "加氢站",
         "氢燃料"
       ],
-      "candidates": 4,
+      "candidates": 3,
       "hits": 1,
       "status": "有新增"
     },
@@ -190,9 +190,9 @@
         "光伏",
         "风电"
       ],
-      "candidates": 28,
-      "hits": 0,
-      "status": "有候选未入库"
+      "candidates": 27,
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "循环经济",
@@ -226,7 +226,7 @@
         "固废",
         "危废"
       ],
-      "candidates": 6,
+      "candidates": 5,
       "hits": 1,
       "status": "有新增"
     },
@@ -239,7 +239,7 @@
         "五大总成",
         "再制造件"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "hits": 1,
       "status": "有新增"
     },
@@ -384,10 +384,12 @@
       },
       {
         "name": "国家能源局",
-        "count": 0,
-        "status": "△ 无独立对口发文",
-        "ids": [],
-        "note": "本月未检索到该部门单独发文"
+        "count": 1,
+        "status": "有独立发文",
+        "ids": [
+          9
+        ],
+        "note": ""
       },
       {
         "name": "市场监管总局",
@@ -414,10 +416,11 @@
       },
       {
         "name": "云南",
-        "count": 2,
+        "count": 3,
         "ids": [
           3,
-          4
+          4,
+          10
         ]
       },
       {
@@ -432,11 +435,12 @@
       },
       {
         "name": "国家",
-        "count": 3,
+        "count": 4,
         "ids": [
           1,
           2,
-          6
+          6,
+          9
         ]
       },
       {
@@ -566,9 +570,11 @@
       },
       {
         "name": "绿色工厂与绿色制造",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          10
+        ],
+        "status": "有"
       },
       {
         "name": "零碳工厂与园区",
@@ -625,9 +631,11 @@
       },
       {
         "name": "可再生能源与储能",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          9
+        ],
+        "status": "有"
       },
       {
         "name": "循环经济",
@@ -744,13 +752,6 @@
       "last_publisher": ""
     },
     {
-      "name": "绿色工厂与绿色制造",
-      "last_title": "云南省2026年度省级绿色工厂 绿色供应链领航企业名单公示",
-      "last_date": "2026-11-26",
-      "last_url": "https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/tzgg/202611/t20261126_4394272.html",
-      "last_publisher": "云南省工业和信息化厅"
-    },
-    {
       "name": "绿证",
       "last_title": "",
       "last_date": "",
@@ -763,13 +764,6 @@
       "last_date": "",
       "last_url": "",
       "last_publisher": ""
-    },
-    {
-      "name": "可再生能源与储能",
-      "last_title": "关于印发《“十五五”新型储能实施方案》的通知",
-      "last_date": "2026-11-13",
-      "last_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261113_1408810.html",
-      "last_publisher": "国家发展改革委"
     },
     {
       "name": "循环经济",
@@ -924,7 +918,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "6 条文件未在网页正文体现文号",
+      "item": "8 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -951,7 +945,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 168,
+      "candidates": 167,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -987,7 +981,7 @@
       "name": "工业和信息化部",
       "adapter": "browser",
       "ok": true,
-      "candidates": 2,
+      "candidates": 4,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1032,7 +1026,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 541,
+      "candidates": 542,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1050,8 +1044,8 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 237,
-      "hit": 0,
+      "candidates": 232,
+      "hit": 1,
       "error": "",
       "group": "部委"
     },
@@ -1257,7 +1251,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 65,
+      "candidates": 63,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1420,7 +1414,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 122,
-      "hit": 4,
+      "hit": 5,
       "error": "",
       "group": "地方"
     },
@@ -1428,7 +1422,7 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 320,
+      "candidates": 319,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1446,7 +1440,7 @@
       "name": "福建省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 185,
+      "candidates": 186,
       "hit": 4,
       "error": "",
       "group": "地方"
@@ -1865,7 +1859,7 @@
       "week": "第一周（1—10日）"
     },
     {
-      "title": "云南省工业和信息化厅关于废止清洁生产和工业固体废物资源综合利用评价 等3个文件的通知",
+      "title": "云南省工业和信息化厅关于废止清洁生产和工业固体废物资源综合利用评价等3个文件的通知",
       "url": "https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/tzgg/202612/t20261202_4395990.html",
       "date_hint": "2026-12-02",
       "date": "2026-12-02",
@@ -2034,6 +2028,61 @@
       "note": "文号未在网页正文中体现，以正式文本为准",
       "no": 8,
       "week": "第一周（1—10日）"
+    },
+    {
+      "title": "国家能源局综合司关于向社会公开征求《新型储能项目管理规范》意见的公告",
+      "url": "http://www.nea.gov.cn/home/zcfg/20261211/4238af637ed34e2d97665acd6ffee027/c.html",
+      "date_hint": "2026-12-11",
+      "date": "2026-12-11",
+      "doc_no": "",
+      "publisher": "国家能源局",
+      "region": "国家",
+      "level": "部委",
+      "source": "国家能源局",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "可再生能源与储能"
+      ],
+      "points": [],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 9,
+      "week": "第二周（11—17日）"
+    },
+    {
+      "title": "云南省工业和信息化厅关于公布2026年度绿色制造名单的通知",
+      "url": "https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/tzgg/202612/t20261211_4398707.html",
+      "date_hint": "2026-12-11",
+      "date": "2026-12-11",
+      "doc_no": "",
+      "publisher": "云南省工业和信息化厅",
+      "region": "云南",
+      "level": "地方",
+      "source": "云南省工信厅",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "绿色工厂与绿色制造"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "按照动态管理要求，经州（市）工业和信息化主管部门核实，将3家省级绿色工厂移出名单"
+        },
+        {
+          "label": "其他要求",
+          "text": "请各级工业和信息化部门加强跟踪指导和动态管理，做好先进经验和典型做法的总结和推广，并积极用好绿色金融支持绿色工厂建设等政策"
+        },
+        {
+          "label": "时限程序",
+          "text": "有关要求，经申报单位自愿申报、州（市）工业和信息化主管部门推荐及专家审核、公示等程序，确定了云南省"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 10,
+      "week": "第二周（11—17日）"
     }
   ]
 }
