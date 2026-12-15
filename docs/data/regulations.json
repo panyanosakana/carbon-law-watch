@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-14 09:16:27",
-  "count": 10,
+  "updated_at": "2026-12-15 09:17:26",
+  "count": 13,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -46,7 +46,7 @@
         "扩围"
       ],
       "candidates": 26,
-      "hits": 1,
+      "hits": 2,
       "status": "有新增"
     },
     {
@@ -92,7 +92,7 @@
         "绿色供应链",
         "绿色设计"
       ],
-      "candidates": 8,
+      "candidates": 11,
       "hits": 1,
       "status": "有新增"
     },
@@ -104,7 +104,7 @@
         "近零碳",
         "零碳算力"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "hits": 1,
       "status": "有新增"
     },
@@ -117,7 +117,7 @@
         "能效",
         "重点行业"
       ],
-      "candidates": 13,
+      "candidates": 12,
       "hits": 1,
       "status": "有新增"
     },
@@ -130,7 +130,7 @@
         "资源综合利用"
       ],
       "candidates": 4,
-      "hits": 1,
+      "hits": 3,
       "status": "有新增"
     },
     {
@@ -214,7 +214,7 @@
         "回收体系",
         "废旧"
       ],
-      "candidates": 4,
+      "candidates": 3,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -239,7 +239,7 @@
         "五大总成",
         "再制造件"
       ],
-      "candidates": 4,
+      "candidates": 3,
       "hits": 1,
       "status": "有新增"
     },
@@ -250,7 +250,7 @@
         "梯次利用",
         "电池回收"
       ],
-      "candidates": 3,
+      "candidates": 2,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -400,10 +400,11 @@
       },
       {
         "name": "商务部",
-        "count": 1,
+        "count": 2,
         "status": "有独立发文",
         "ids": [
-          2
+          2,
+          11
         ],
         "note": ""
       }
@@ -435,12 +436,13 @@
       },
       {
         "name": "国家",
-        "count": 4,
+        "count": 5,
         "ids": [
           1,
           2,
           6,
-          9
+          9,
+          11
         ]
       },
       {
@@ -502,8 +504,11 @@
       },
       {
         "name": "湖北",
-        "count": 0,
-        "ids": []
+        "count": 2,
+        "ids": [
+          12,
+          13
+        ]
       },
       {
         "name": "福建",
@@ -544,9 +549,10 @@
       },
       {
         "name": "全国碳市场",
-        "count": 1,
+        "count": 2,
         "ids": [
-          2
+          2,
+          11
         ],
         "status": "有"
       },
@@ -594,9 +600,11 @@
       },
       {
         "name": "工业节能与综合利用",
-        "count": 1,
+        "count": 3,
         "ids": [
-          3
+          3,
+          12,
+          13
         ],
         "status": "有"
       },
@@ -732,10 +740,10 @@
     },
     {
       "name": "CCER与碳信用",
-      "last_title": "",
-      "last_date": "",
-      "last_url": "",
-      "last_publisher": ""
+      "last_title": "关于发布《温室气体自愿减排项目方法学 乔木林经营碳汇（CCER—13—001—V01）》等2项方法学的通知",
+      "last_date": "2026-11-09",
+      "last_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202611/t20261109_1185815.html",
+      "last_publisher": "生态环境部"
     },
     {
       "name": "产品碳足迹",
@@ -918,7 +926,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "8 条文件未在网页正文体现文号",
+      "item": "10 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -945,7 +953,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 166,
+      "candidates": 165,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -981,7 +989,7 @@
       "name": "工业和信息化部",
       "adapter": "browser",
       "ok": true,
-      "candidates": 61,
+      "candidates": 0,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1026,7 +1034,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 544,
+      "candidates": 545,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1036,7 +1044,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 72,
-      "hit": 2,
+      "hit": 3,
       "error": "",
       "group": "部委"
     },
@@ -1062,7 +1070,7 @@
       "name": "国家统计局",
       "adapter": "html",
       "ok": true,
-      "candidates": 81,
+      "candidates": 82,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1080,7 +1088,7 @@
       "name": "国家认监委",
       "adapter": "html",
       "ok": true,
-      "candidates": 45,
+      "candidates": 46,
       "hit": 0,
       "error": "",
       "group": "认证标准"
@@ -1251,7 +1259,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 63,
+      "candidates": 64,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1414,7 +1422,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 122,
-      "hit": 5,
+      "hit": 4,
       "error": "",
       "group": "地方"
     },
@@ -1422,8 +1430,8 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 319,
-      "hit": 0,
+      "candidates": 315,
+      "hit": 2,
       "error": "",
       "group": "地方"
     },
@@ -1476,9 +1484,9 @@
   "reference": [
     {
       "title": "商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告",
-      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_81ee2b042e9a4f7d8f5be549e3721ee8.html",
-      "date_hint": "2026-11-30",
-      "date": "2026-11-30",
+      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_e1ae398b03e445b2b3c2201f79890cd1.html",
+      "date_hint": "",
+      "date": "2026-11-28",
       "doc_no": "",
       "publisher": "商务部",
       "region": "国家",
@@ -1666,39 +1674,6 @@
       "note": ""
     },
     {
-      "title": "福建省工业和信息化厅关于组织申报2026年工业节能降碳标准奖励的通知",
-      "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261120_7253140.htm",
-      "date_hint": "2026-11-20",
-      "date": "2026-11-20",
-      "doc_no": "",
-      "publisher": "福建省工业和信息化厅",
-      "region": "福建",
-      "level": "地方",
-      "source": "福建省工信厅",
-      "nature": "正式发文",
-      "type": "",
-      "domains": [
-        "节能降碳",
-        "工业节能与综合利用"
-      ],
-      "points": [
-        {
-          "label": "奖惩监管",
-          "text": "为支持工业重点领域、重点行业节能降碳标准研究编制，根据我厅会同省财政厅等七部门联合印发的《关于推动制造业绿色低碳发展的若干措施》（闽工信规〔2025〕5号），现就组织申报工业节能降碳标准奖励通知如下"
-        },
-        {
-          "label": "奖惩监管",
-          "text": "申报单位按照上述要求，向我厅提交《工业节能降碳标准奖励申报表》及相关佐证材料（纸质版一式三份，电子版同步发送工作邮箱），申报截止时间为2026年11月30日"
-        },
-        {
-          "label": "奖惩监管",
-          "text": "我厅将在审核、公示的基础上，对符合条件的申报项目按规定拨付奖励资金"
-        }
-      ],
-      "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准"
-    },
-    {
       "title": "市场监管总局办公厅 工业和信息化部办公厅关于公布计量支撑产业新质生产力发展2026年度重点项目的通知",
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2026/art_e79321a00cfc421881829bf63ce05c3a.html",
       "date_hint": "",
@@ -1791,6 +1766,38 @@
       "points": [],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准"
+    },
+    {
+      "title": "关于发布《温室气体自愿减排项目方法学 乔木林经营碳汇（CCER—13—001—V01）》等2项方法学的通知",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202611/t20261109_1185815.html",
+      "date_hint": "2026-11-09",
+      "date": "2026-11-09",
+      "doc_no": "环办气候函〔2026〕428号",
+      "publisher": "生态环境部",
+      "region": "国家",
+      "level": "部委",
+      "source": "生态环境部",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "CCER与碳信用"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "各地方生态环境、林草等主管部门应鼓励支持符合条件的乔木林经营碳汇、更新造林碳汇项目积极参与全国温室气体自愿减排交易市场并获得减排量收益"
+        },
+        {
+          "label": "其他要求",
+          "text": "如项目业主不是林木所有权人，除提供林木所有权证明文件外，还须提供林木所有权人与项目业主之间签订的减排量转让协议"
+        },
+        {
+          "label": "其他要求",
+          "text": "温室气体自愿减排项目方法学 更新造林碳汇（CCER—14—006—V01）"
+        }
+      ],
+      "attach_only": false,
+      "note": ""
     }
   ],
   "items": [
@@ -2082,6 +2089,79 @@
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
       "no": 10,
+      "week": "第二周（11—17日）"
+    },
+    {
+      "title": "关于发布获得2027年蔺草及蔺草制品出口配额招标投标资格企业名单和第一次招标系数的通知",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_46800debd9394400af5208fea19e57b6.html",
+      "date_hint": "2026-12-14",
+      "date": "2026-12-14",
+      "doc_no": "商贸农函〔2026〕222号",
+      "publisher": "商务部",
+      "region": "国家",
+      "level": "部委",
+      "source": "商务部",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "全国碳市场"
+      ],
+      "points": [],
+      "attach_only": false,
+      "note": "",
+      "no": 11,
+      "week": "第二周（11—17日）"
+    },
+    {
+      "title": "关于保康楚烽化工有限公司200万吨/年磷石膏综合利用项目产能置换方案的公示",
+      "url": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gsgg/202612/t20261214_6146674.shtml",
+      "date_hint": "2026-12-14",
+      "date": "2026-12-14",
+      "doc_no": "",
+      "publisher": "湖北省经济和信息化厅",
+      "region": "湖北",
+      "level": "地方",
+      "source": "湖北省经信厅",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "工业节能与综合利用"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "按照工业和信息化部《关于印发〈水泥玻璃行业产能置换实施办法（2024年本）〉的通知》（工信部原〔2024〕206号）有关规定，现对保康楚烽化工有限公司200万吨/年磷石膏综合利用项目产能置换方案予以公示"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 12,
+      "week": "第二周（11—17日）"
+    },
+    {
+      "title": "关于宜都兴华化工有限公司200万吨/年磷石膏资源化综合利用项目产能置换方案...",
+      "url": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gsgg/202612/t20261214_6146679.shtml",
+      "date_hint": "2026-12-14",
+      "date": "2026-12-14",
+      "doc_no": "",
+      "publisher": "湖北省经济和信息化厅",
+      "region": "湖北",
+      "level": "地方",
+      "source": "湖北省经信厅",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "工业节能与综合利用"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "按照工业和信息化部《关于印发〈水泥玻璃行业产能置换实施办法（2024年本）〉的通知》（工信部原〔2024〕206号）有关规定，现对宜都兴华化工有限公司200万吨/年磷石膏资源化综合利用项目产能置换方案予以公示"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 13,
       "week": "第二周（11—17日）"
     }
   ]
