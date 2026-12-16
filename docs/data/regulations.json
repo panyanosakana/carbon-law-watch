@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-15 09:17:26",
-  "count": 13,
+  "updated_at": "2026-12-16 19:00:02",
+  "count": 14,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -92,7 +92,7 @@
         "绿色供应链",
         "绿色设计"
       ],
-      "candidates": 11,
+      "candidates": 8,
       "hits": 1,
       "status": "有新增"
     },
@@ -165,7 +165,7 @@
         "电价",
         "辅助服务"
       ],
-      "candidates": 10,
+      "candidates": 9,
       "hits": 2,
       "status": "有新增"
     },
@@ -190,7 +190,7 @@
         "光伏",
         "风电"
       ],
-      "candidates": 27,
+      "candidates": 28,
       "hits": 1,
       "status": "有新增"
     },
@@ -290,7 +290,7 @@
         "能源计量",
         "计量"
       ],
-      "candidates": 7,
+      "candidates": 3,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -325,9 +325,9 @@
         "合格评定",
         "认可规则"
       ],
-      "candidates": 4,
-      "hits": 0,
-      "status": "有候选未入库"
+      "candidates": 6,
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "生态环境法典与执法",
@@ -404,7 +404,7 @@
         "status": "有独立发文",
         "ids": [
           2,
-          11
+          12
         ],
         "note": ""
       }
@@ -421,7 +421,7 @@
         "ids": [
           3,
           4,
-          10
+          11
         ]
       },
       {
@@ -436,13 +436,14 @@
       },
       {
         "name": "国家",
-        "count": 5,
+        "count": 6,
         "ids": [
           1,
           2,
           6,
           9,
-          11
+          10,
+          12
         ]
       },
       {
@@ -506,8 +507,8 @@
         "name": "湖北",
         "count": 2,
         "ids": [
-          12,
-          13
+          13,
+          14
         ]
       },
       {
@@ -552,7 +553,7 @@
         "count": 2,
         "ids": [
           2,
-          11
+          12
         ],
         "status": "有"
       },
@@ -578,7 +579,7 @@
         "name": "绿色工厂与绿色制造",
         "count": 1,
         "ids": [
-          10
+          11
         ],
         "status": "有"
       },
@@ -603,8 +604,8 @@
         "count": 3,
         "ids": [
           3,
-          12,
-          13
+          13,
+          14
         ],
         "status": "有"
       },
@@ -711,9 +712,11 @@
       },
       {
         "name": "认证认可与合格评定",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          10
+        ],
+        "status": "有"
       },
       {
         "name": "生态环境法典与执法",
@@ -726,10 +729,10 @@
   "no_hit_domains": [
     {
       "name": "碳达峰碳中和",
-      "last_title": "",
-      "last_date": "",
-      "last_url": "",
-      "last_publisher": ""
+      "last_title": "关于印发《实施全面节约战略行动方案》的通知",
+      "last_date": "2026-11-03",
+      "last_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261103_1408504.html",
+      "last_publisher": "国家发展改革委"
     },
     {
       "name": "碳排放双控",
@@ -810,10 +813,10 @@
     },
     {
       "name": "碳计量与能源计量",
-      "last_title": "市场监管总局办公厅关于公布产业计量成果库第二批入库成果名单的通知",
-      "last_date": "2026-11-20",
-      "last_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2026/art_e4ea56d1a8d74987830270282edf446f.html",
-      "last_publisher": "市场监管总局"
+      "last_title": "",
+      "last_date": "",
+      "last_url": "",
+      "last_publisher": ""
     },
     {
       "name": "绿色金融与转型金融",
@@ -828,13 +831,6 @@
       "last_date": "",
       "last_url": "",
       "last_publisher": ""
-    },
-    {
-      "name": "认证认可与合格评定",
-      "last_title": "【已结束】 关于CNAS-RL01《实验室认可规则》等四份文件修订公开征求意见的通知",
-      "last_date": "2026-11-26",
-      "last_url": "https://www.cnas.org.cn/zxzx/zqyj/art/2026/art_97f443bc0eba4c9bab598aadf6f6a928.html",
-      "last_publisher": "中国合格评定国家认可委员会"
     },
     {
       "name": "生态环境法典与执法",
@@ -926,7 +922,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "10 条文件未在网页正文体现文号",
+      "item": "11 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -953,7 +949,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 165,
+      "candidates": 163,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -989,7 +985,7 @@
       "name": "工业和信息化部",
       "adapter": "browser",
       "ok": true,
-      "candidates": 0,
+      "candidates": 4,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1034,7 +1030,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 545,
+      "candidates": 544,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1052,7 +1048,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 232,
+      "candidates": 235,
       "hit": 1,
       "error": "",
       "group": "部委"
@@ -1061,7 +1057,7 @@
       "name": "市场监管总局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 42,
+      "candidates": 21,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1070,7 +1066,7 @@
       "name": "国家统计局",
       "adapter": "html",
       "ok": true,
-      "candidates": 82,
+      "candidates": 81,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1079,7 +1075,7 @@
       "name": "中国人民银行",
       "adapter": "html",
       "ok": true,
-      "candidates": 115,
+      "candidates": 117,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1088,7 +1084,7 @@
       "name": "国家认监委",
       "adapter": "html",
       "ok": true,
-      "candidates": 46,
+      "candidates": 45,
       "hit": 0,
       "error": "",
       "group": "认证标准"
@@ -1098,7 +1094,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 47,
-      "hit": 0,
+      "hit": 1,
       "error": "",
       "group": "认证标准"
     },
@@ -1430,7 +1426,7 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 315,
+      "candidates": 319,
       "hit": 2,
       "error": "",
       "group": "地方"
@@ -1562,28 +1558,44 @@
       "note": "文号未在网页正文中体现，以正式文本为准"
     },
     {
-      "title": "广东省工业和信息化厅关于2026年度第二批省绿色工厂名单的公示",
-      "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_4984926.html",
-      "date_hint": "",
+      "title": "市场监管总局关于印发《认证认可检验检测优质高效发展“十五五”规划》的通知",
+      "url": "https://www.cnca.gov.cn/zwxx/tz/2026/art/2026/art_19bcb8d1f35944748ca9b0871482ade8.html",
+      "date_hint": "2026-11-25",
       "date": "2026-11-25",
-      "doc_no": "",
-      "publisher": "广东省工业和信息化厅",
-      "region": "广东",
-      "level": "地方",
-      "source": "广东省工信厅",
-      "nature": "公示/名单",
+      "doc_no": "国市监认证发〔2026〕133号",
+      "publisher": "国家认监委",
+      "region": "国家",
+      "level": "部委",
+      "source": "国家认监委",
+      "nature": "正式发文",
       "type": "",
       "domains": [
-        "绿色工厂与绿色制造"
+        "认证认可与合格评定"
       ],
       "points": [
         {
+          "label": "奖惩监管",
+          "text": "加强碳达峰碳中和认证认可检验检测能力建设，强化温室气体自愿减排交易市场审定与核查机构监管，对全国碳排放权交易市场核查机构实施认证机构资质管理，加强可持续性信息领域合格评定标准与技术研究，丰富和完善审定与核查机构认可门类"
+        },
+        {
+          "label": "适用范围",
+          "text": "推进认证认可检验检测领域行政执法相关标准衔接统一，健全行政处罚裁量权适用规则"
+        },
+        {
+          "label": "适用范围",
+          "text": "按照认证规则备案有关要求，对机构申请备案认证规则的依据标准、证书标志、名称使用等合规性进行严格审查，防止超范围备案，有效规范认证活动"
+        },
+        {
           "label": "其他要求",
-          "text": "以单位名义反映情况的，请提供真实单位名称（加盖公章）、联系人、联系方式和反映事项书面证明材料等"
+          "text": "完善认证认可检验检测数字基础设施，稳步推广应用数字认证证书和检测报告"
+        },
+        {
+          "label": "奖惩监管",
+          "text": "深化信息联网核查机制，加大认证认可检验检测信息对接电商平台、监管部门的联网核查力度"
         }
       ],
       "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准"
+      "note": ""
     },
     {
       "title": "北京市经济和信息化局关于组织开展北京市零碳工厂建设的通知",
@@ -1648,62 +1660,6 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准"
-    },
-    {
-      "title": "市场监管总局办公厅关于公布产业计量成果库第二批入库成果名单的通知",
-      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2026/art_e4ea56d1a8d74987830270282edf446f.html",
-      "date_hint": "",
-      "date": "2026-11-20",
-      "doc_no": "市监计量函〔2026〕624号",
-      "publisher": "市场监管总局",
-      "region": "国家",
-      "level": "部委",
-      "source": "市场监管总局",
-      "nature": "公示/名单",
-      "type": "",
-      "domains": [
-        "碳计量与能源计量"
-      ],
-      "points": [
-        {
-          "label": "奖惩监管",
-          "text": "，进一步加强产业计量成果共享和应用，更好发挥计量服务产业高质量发展的作用，市场监管总局于"
-        }
-      ],
-      "attach_only": false,
-      "note": ""
-    },
-    {
-      "title": "市场监管总局办公厅 工业和信息化部办公厅关于公布计量支撑产业新质生产力发展2026年度重点项目的通知",
-      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2026/art_e79321a00cfc421881829bf63ce05c3a.html",
-      "date_hint": "",
-      "date": "2026-11-18",
-      "doc_no": "市监计量函〔2026〕607号",
-      "publisher": "市场监管总局办公厅 工业和信息化部办公厅",
-      "region": "国家",
-      "level": "部委",
-      "source": "市场监管总局",
-      "nature": "正式发文",
-      "type": "",
-      "domains": [
-        "碳计量与能源计量"
-      ],
-      "points": [
-        {
-          "label": "目标任务",
-          "text": "各项目承担单位应切实履行主体责任，制定详细的项目推进计划，细化时间节点和阶段性目标，确保项目有序实施"
-        },
-        {
-          "label": "奖惩监管",
-          "text": "市场监管总局、工业和信息化部联合开展了计量支撑产业新质生产力发展"
-        },
-        {
-          "label": "其他要求",
-          "text": "各项目承担单位应注重项目成果的产业化和实际应用，及时总结形成可复制、可推广的计量技术解决方案和典型经验"
-        }
-      ],
-      "attach_only": false,
-      "note": ""
     },
     {
       "title": "云南省报废机动车回收拆解企业资质认定情况公示",
@@ -1794,6 +1750,57 @@
         {
           "label": "其他要求",
           "text": "温室气体自愿减排项目方法学 更新造林碳汇（CCER—14—006—V01）"
+        }
+      ],
+      "attach_only": false,
+      "note": ""
+    },
+    {
+      "title": "关于印发《实施全面节约战略行动方案》的通知",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261103_1408504.html",
+      "date_hint": "2026-11-03",
+      "date": "2026-11-03",
+      "doc_no": "发改环资〔2026〕1424号",
+      "publisher": "国家发展改革委",
+      "region": "国家",
+      "level": "部委",
+      "source": "国家发展改革委",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "碳达峰碳中和"
+      ],
+      "points": [],
+      "attach_only": true,
+      "note": "正文以 PDF/OFD 附件发布，无网页正文可摘抄"
+    },
+    {
+      "title": "国家发展改革委等部门联合印发《实施全面节约战略行动方案》",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202611/t20261103_1408529.html",
+      "date_hint": "2026-11-03",
+      "date": "2026-11-03",
+      "doc_no": "发改环资〔2026〕1424号",
+      "publisher": "国家发展改革委",
+      "region": "国家",
+      "level": "部委",
+      "source": "国家发展改革委",
+      "nature": "政策动态",
+      "type": "",
+      "domains": [
+        "碳达峰碳中和"
+      ],
+      "points": [
+        {
+          "label": "目标任务",
+          "text": "下一步，国家发展改革委、工业和信息化部、自然资源部、水利部、国管局将会同有关部门加强统筹协调和督促指导，细化目标任务，压实各方责任，扎实推动《方案》各项任务举措落实落地，强化《方案》实施过程中的跟踪评估，充分发挥政府、企业、行业协会、社会公众等各…"
+        },
+        {
+          "label": "其他要求",
+          "text": "《方案》坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，完整准确全面贯彻新发展理念，牢固树立节约集约循环利用的资源观，把节约资源贯穿于经济社会发展全过程、各领域，推进资源总量管理、科学配置、全面节约、循环利用…"
+        },
+        {
+          "label": "目标任务",
+          "text": "《方案》突出问题导向，从推进“能水粮地矿材”各类资源要素节约和增强全民节约意识等7个方面，分别提出了重点任务举措"
         }
       ],
       "attach_only": false,
@@ -2058,6 +2065,36 @@
       "week": "第二周（11—17日）"
     },
     {
+      "title": "年第24号公告 关于暂停奥煌检测技术服务(上海)有限公司常规产品认证认可资格六个月的公告",
+      "url": "https://www.cnas.org.cn/zxzx/rkgg/art/2026/art_db012cf9d8f349cda295b8b215f8dfe5.html",
+      "date_hint": "",
+      "date": "2026-12-11",
+      "doc_no": "",
+      "publisher": "中国合格评定国家认可委员会",
+      "region": "国家",
+      "level": "部委",
+      "source": "CNAS",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "认证认可与合格评定"
+      ],
+      "points": [
+        {
+          "label": "奖惩监管",
+          "text": "认可资格暂停后，该机构应将暂停信息及相关后果告知其受影响的客户，不得有不当延误"
+        },
+        {
+          "label": "奖惩监管",
+          "text": "在被暂停认可资格期间，该机构不得以获准CNAS认可的名义，继续在上述认证领域内宣传其认可状态、开展对客户的初次认证和再认证活动"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 10,
+      "week": "第二周（11—17日）"
+    },
+    {
       "title": "云南省工业和信息化厅关于公布2026年度绿色制造名单的通知",
       "url": "https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/tzgg/202612/t20261211_4398707.html",
       "date_hint": "2026-12-11",
@@ -2088,7 +2125,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 10,
+      "no": 11,
       "week": "第二周（11—17日）"
     },
     {
@@ -2109,7 +2146,7 @@
       "points": [],
       "attach_only": false,
       "note": "",
-      "no": 11,
+      "no": 12,
       "week": "第二周（11—17日）"
     },
     {
@@ -2135,7 +2172,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 12,
+      "no": 13,
       "week": "第二周（11—17日）"
     },
     {
@@ -2161,7 +2198,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 13,
+      "no": 14,
       "week": "第二周（11—17日）"
     }
   ]
