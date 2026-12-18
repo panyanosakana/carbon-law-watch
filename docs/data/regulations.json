@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-17 12:40:55",
-  "count": 19,
+  "updated_at": "2026-12-18 11:56:54",
+  "count": 20,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -45,8 +45,8 @@
         "清缴",
         "扩围"
       ],
-      "candidates": 26,
-      "hits": 2,
+      "candidates": 29,
+      "hits": 3,
       "status": "有新增"
     },
     {
@@ -92,7 +92,7 @@
         "绿色供应链",
         "绿色设计"
       ],
-      "candidates": 11,
+      "candidates": 10,
       "hits": 2,
       "status": "有新增"
     },
@@ -117,7 +117,7 @@
         "能效",
         "重点行业"
       ],
-      "candidates": 13,
+      "candidates": 10,
       "hits": 2,
       "status": "有新增"
     },
@@ -406,11 +406,12 @@
       },
       {
         "name": "商务部",
-        "count": 2,
+        "count": 3,
         "status": "有独立发文",
         "ids": [
           2,
-          12
+          12,
+          20
         ],
         "note": ""
       }
@@ -444,7 +445,7 @@
       },
       {
         "name": "国家",
-        "count": 10,
+        "count": 11,
         "ids": [
           1,
           2,
@@ -455,7 +456,8 @@
           13,
           16,
           17,
-          18
+          18,
+          20
         ]
       },
       {
@@ -562,10 +564,11 @@
       },
       {
         "name": "全国碳市场",
-        "count": 2,
+        "count": 3,
         "ids": [
           2,
-          12
+          12,
+          20
         ],
         "status": "有"
       },
@@ -954,7 +957,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 165,
+      "candidates": 164,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -981,7 +984,7 @@
       "name": "国家发展改革委",
       "adapter": "html",
       "ok": true,
-      "candidates": 258,
+      "candidates": 256,
       "hit": 2,
       "error": "",
       "group": "部委"
@@ -1035,7 +1038,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 544,
+      "candidates": 545,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1045,7 +1048,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 72,
-      "hit": 3,
+      "hit": 4,
       "error": "",
       "group": "部委"
     },
@@ -1053,7 +1056,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 235,
+      "candidates": 234,
       "hit": 1,
       "error": "",
       "group": "部委"
@@ -1260,7 +1263,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 63,
+      "candidates": 64,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1431,7 +1434,7 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 320,
+      "candidates": 318,
       "hit": 2,
       "error": "",
       "group": "地方"
@@ -1449,7 +1452,7 @@
       "name": "福建省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 186,
+      "candidates": 185,
       "hit": 4,
       "error": "",
       "group": "地方"
@@ -2367,6 +2370,32 @@
       "note": "文号未在网页正文中体现，以正式文本为准",
       "no": 19,
       "week": "第二周（11—17日）"
+    },
+    {
+      "title": "年甘草及甘草制品出口配额公开招标投标企业名单",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_46dadcea615942f5a83216c7dc222841.html",
+      "date_hint": "2026-12-18",
+      "date": "2026-12-18",
+      "doc_no": "商贸轻纺医函〔2026〕208号",
+      "publisher": "商务部",
+      "region": "国家",
+      "level": "部委",
+      "source": "商务部",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "全国碳市场"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "符合甘草酸粉、甘草酸盐类、甘草次酸及其衍生物、其他甘草酸投标资格的企业（"
+        }
+      ],
+      "attach_only": false,
+      "note": "",
+      "no": 20,
+      "week": "第三周（18—24日）"
     }
   ]
 }
