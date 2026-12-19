@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-18 11:56:54",
-  "count": 20,
+  "updated_at": "2026-12-19 11:52:53",
+  "count": 24,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -46,7 +46,7 @@
         "扩围"
       ],
       "candidates": 29,
-      "hits": 3,
+      "hits": 4,
       "status": "有新增"
     },
     {
@@ -58,8 +58,8 @@
         "方法学",
         "减排量"
       ],
-      "candidates": 5,
-      "hits": 1,
+      "candidates": 6,
+      "hits": 2,
       "status": "有新增"
     },
     {
@@ -104,8 +104,8 @@
         "近零碳",
         "零碳算力"
       ],
-      "candidates": 4,
-      "hits": 1,
+      "candidates": 6,
+      "hits": 2,
       "status": "有新增"
     },
     {
@@ -165,7 +165,7 @@
         "电价",
         "辅助服务"
       ],
-      "candidates": 9,
+      "candidates": 8,
       "hits": 2,
       "status": "有新增"
     },
@@ -190,8 +190,8 @@
         "光伏",
         "风电"
       ],
-      "candidates": 28,
-      "hits": 1,
+      "candidates": 29,
+      "hits": 2,
       "status": "有新增"
     },
     {
@@ -269,7 +269,7 @@
         "制冷剂",
         "电子特气"
       ],
-      "candidates": 13,
+      "candidates": 12,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -370,11 +370,12 @@
       },
       {
         "name": "生态环境部",
-        "count": 2,
+        "count": 3,
         "status": "有独立发文",
         "ids": [
           6,
-          17
+          17,
+          21
         ],
         "note": ""
       },
@@ -387,10 +388,11 @@
       },
       {
         "name": "国家能源局",
-        "count": 1,
+        "count": 2,
         "status": "有独立发文",
         "ids": [
-          9
+          9,
+          20
         ],
         "note": ""
       },
@@ -406,12 +408,13 @@
       },
       {
         "name": "商务部",
-        "count": 3,
+        "count": 4,
         "status": "有独立发文",
         "ids": [
           2,
           12,
-          20
+          22,
+          23
         ],
         "note": ""
       }
@@ -445,7 +448,7 @@
       },
       {
         "name": "国家",
-        "count": 11,
+        "count": 14,
         "ids": [
           1,
           2,
@@ -457,7 +460,10 @@
           16,
           17,
           18,
-          20
+          20,
+          21,
+          22,
+          23
         ]
       },
       {
@@ -527,10 +533,11 @@
       },
       {
         "name": "福建",
-        "count": 2,
+        "count": 3,
         "ids": [
           7,
-          8
+          8,
+          24
         ]
       },
       {
@@ -564,19 +571,21 @@
       },
       {
         "name": "全国碳市场",
-        "count": 3,
+        "count": 4,
         "ids": [
           2,
           12,
-          20
+          22,
+          23
         ],
         "status": "有"
       },
       {
         "name": "CCER与碳信用",
-        "count": 1,
+        "count": 2,
         "ids": [
-          17
+          17,
+          21
         ],
         "status": "有"
       },
@@ -603,9 +612,10 @@
       },
       {
         "name": "零碳工厂与园区",
-        "count": 1,
+        "count": 2,
         "ids": [
-          7
+          7,
+          24
         ],
         "status": "有"
       },
@@ -659,9 +669,10 @@
       },
       {
         "name": "可再生能源与储能",
-        "count": 1,
+        "count": 2,
         "ids": [
-          9
+          9,
+          20
         ],
         "status": "有"
       },
@@ -930,7 +941,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "13 条文件未在网页正文体现文号",
+      "item": "15 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -957,7 +968,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 164,
+      "candidates": 166,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -1003,7 +1014,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 333,
-      "hit": 2,
+      "hit": 3,
       "error": "",
       "group": "部委"
     },
@@ -1038,7 +1049,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 545,
+      "candidates": 544,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1056,8 +1067,8 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 234,
-      "hit": 1,
+      "candidates": 235,
+      "hit": 2,
       "error": "",
       "group": "部委"
     },
@@ -1092,7 +1103,7 @@
       "name": "国家认监委",
       "adapter": "html",
       "ok": true,
-      "candidates": 45,
+      "candidates": 46,
       "hit": 0,
       "error": "",
       "group": "认证标准"
@@ -1263,7 +1274,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 64,
+      "candidates": 63,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1452,8 +1463,8 @@
       "name": "福建省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 185,
-      "hit": 4,
+      "candidates": 186,
+      "hit": 6,
       "error": "",
       "group": "地方"
     },
@@ -2259,7 +2270,7 @@
     {
       "title": "市场监管总局办公厅关于做好2027年国家计量技术规范制定、修订及宣贯工作的通知",
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2026/art_8c0ac1eee8c54406ab715816ede24c23.html",
-      "date_hint": "2026-12-15",
+      "date_hint": "",
       "date": "2026-12-15",
       "doc_no": "市监计量函〔2026〕660号",
       "publisher": "市场监管总局",
@@ -2372,6 +2383,95 @@
       "week": "第二周（11—17日）"
     },
     {
+      "title": "关于2026年11月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
+      "url": "http://www.nea.gov.cn/home/zcfg/20261218/070027510f344c9da1f777bd359e444a/c.html",
+      "date_hint": "2026-12-18",
+      "date": "2026-12-18",
+      "doc_no": "",
+      "publisher": "国家能源局",
+      "region": "国家",
+      "level": "部委",
+      "source": "国家能源局",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "可再生能源与储能"
+      ],
+      "points": [],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 20,
+      "week": "第三周（18—24日）"
+    },
+    {
+      "title": "关于发布《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》的通知",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190159.html",
+      "date_hint": "2026-12-18",
+      "date": "2026-12-18",
+      "doc_no": "环办气候函〔2026〕502号",
+      "publisher": "生态环境部",
+      "region": "国家",
+      "level": "部委",
+      "source": "生态环境部",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "CCER与碳信用"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "各地方生态环境、交通运输等主管部门应鼓励支持符合条件的矿山运输用车电动化项目积极参与全国温室气体自愿减排交易市场并获得减排量收益"
+        },
+        {
+          "label": "其他要求",
+          "text": "指导有关项目业主按照《方法学》等有关文件要求将项目监测数据与全国碳市场管理平台（以下简称管理平台）联网"
+        },
+        {
+          "label": "其他要求",
+          "text": "指导有关项目业主按照《管理办法》规定，对项目唯一性以及所提供材料的真实性、完整性和有效性作出承诺，并加强能力建设"
+        }
+      ],
+      "attach_only": false,
+      "note": "",
+      "no": 21,
+      "week": "第三周（18—24日）"
+    },
+    {
+      "title": "商务部关于下达2027年农产品出口配额第一次分配数量的通知",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_7f508d2d369d4ffdac65dc0ed2f80df3.html",
+      "date_hint": "2026-12-18",
+      "date": "2026-12-18",
+      "doc_no": "商贸函〔2026〕613号",
+      "publisher": "商务部",
+      "region": "国家",
+      "level": "部委",
+      "source": "商务部",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "全国碳市场"
+      ],
+      "points": [
+        {
+          "label": "奖惩监管",
+          "text": "近三年发生人员重伤或死亡的生产安全事故的企业，不得参与配额分配"
+        },
+        {
+          "label": "其他要求",
+          "text": "对获得供港澳小麦粉出口配额的企业，有关地方商务主管部门要参照上述要求进行安全生产监督管理"
+        },
+        {
+          "label": "奖惩监管",
+          "text": "关出口许可证发证机构在出口许可证备注栏内加注“限于出口至香港，不得转口”或“限于出口至澳门，不得转口”"
+        }
+      ],
+      "attach_only": false,
+      "note": "",
+      "no": 22,
+      "week": "第三周（18—24日）"
+    },
+    {
       "title": "年甘草及甘草制品出口配额公开招标投标企业名单",
       "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_46dadcea615942f5a83216c7dc222841.html",
       "date_hint": "2026-12-18",
@@ -2394,7 +2494,37 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 20,
+      "no": 23,
+      "week": "第三周（18—24日）"
+    },
+    {
+      "title": "福建省工业和信息化厅关于公布2026年度福建省零碳工厂名单和近零碳工厂建设名单的通知",
+      "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261218_7268917.htm",
+      "date_hint": "2026-12-18",
+      "date": "2026-12-18",
+      "doc_no": "",
+      "publisher": "福建省工业和信息化厅",
+      "region": "福建",
+      "level": "地方",
+      "source": "福建省工信厅",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "零碳工厂与园区"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "其中，列入省级近零碳工厂建设名单内的企业，应按照《管理办法》相关要求进行建设"
+        },
+        {
+          "label": "其他要求",
+          "text": "各地工信部门要切实加强对建设名单内企业的常态化跟踪、指导和监督，及时掌握建设进度，适时提出验收申请，梳理总结经验和有效做法"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 24,
       "week": "第三周（18—24日）"
     }
   ]
