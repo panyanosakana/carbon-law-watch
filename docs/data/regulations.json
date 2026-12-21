@@ -5,7 +5,7 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-20 11:40:53",
+  "updated_at": "2026-12-21 11:58:19",
   "count": 24,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
@@ -45,7 +45,7 @@
         "清缴",
         "扩围"
       ],
-      "candidates": 29,
+      "candidates": 30,
       "hits": 4,
       "status": "有新增"
     },
@@ -177,7 +177,7 @@
         "加氢站",
         "氢燃料"
       ],
-      "candidates": 3,
+      "candidates": 1,
       "hits": 1,
       "status": "有新增"
     },
@@ -290,7 +290,7 @@
         "能源计量",
         "计量"
       ],
-      "candidates": 7,
+      "candidates": 6,
       "hits": 1,
       "status": "有新增"
     },
@@ -364,7 +364,7 @@
         "count": 1,
         "status": "有独立发文",
         "ids": [
-          18
+          19
         ],
         "note": ""
       },
@@ -374,8 +374,8 @@
         "status": "有独立发文",
         "ids": [
           6,
-          17,
-          21
+          18,
+          22
         ],
         "note": ""
       },
@@ -392,7 +392,7 @@
         "status": "有独立发文",
         "ids": [
           9,
-          20
+          21
         ],
         "note": ""
       },
@@ -401,8 +401,8 @@
         "count": 2,
         "status": "有独立发文",
         "ids": [
-          13,
-          16
+          14,
+          17
         ],
         "note": ""
       },
@@ -413,7 +413,7 @@
         "ids": [
           2,
           12,
-          22,
+          13,
           23
         ],
         "note": ""
@@ -438,7 +438,7 @@
         "name": "北京",
         "count": 1,
         "ids": [
-          19
+          20
         ]
       },
       {
@@ -457,10 +457,10 @@
           10,
           12,
           13,
-          16,
+          14,
           17,
           18,
-          20,
+          19,
           21,
           22,
           23
@@ -527,8 +527,8 @@
         "name": "湖北",
         "count": 2,
         "ids": [
-          14,
-          15
+          15,
+          16
         ]
       },
       {
@@ -575,7 +575,7 @@
         "ids": [
           2,
           12,
-          22,
+          13,
           23
         ],
         "status": "有"
@@ -584,8 +584,8 @@
         "name": "CCER与碳信用",
         "count": 2,
         "ids": [
-          17,
-          21
+          18,
+          22
         ],
         "status": "有"
       },
@@ -606,7 +606,7 @@
         "count": 2,
         "ids": [
           11,
-          19
+          20
         ],
         "status": "有"
       },
@@ -624,7 +624,7 @@
         "count": 2,
         "ids": [
           8,
-          18
+          19
         ],
         "status": "有"
       },
@@ -633,8 +633,8 @@
         "count": 3,
         "ids": [
           3,
-          14,
-          15
+          15,
+          16
         ],
         "status": "有"
       },
@@ -672,7 +672,7 @@
         "count": 2,
         "ids": [
           9,
-          20
+          21
         ],
         "status": "有"
       },
@@ -726,7 +726,7 @@
         "name": "碳计量与能源计量",
         "count": 1,
         "ids": [
-          16
+          17
         ],
         "status": "有"
       },
@@ -747,7 +747,7 @@
         "count": 2,
         "ids": [
           10,
-          13
+          14
         ],
         "status": "有"
       },
@@ -762,10 +762,10 @@
   "no_hit_domains": [
     {
       "name": "碳达峰碳中和",
-      "last_title": "",
-      "last_date": "",
-      "last_url": "",
-      "last_publisher": ""
+      "last_title": "关于印发《实施全面节约战略行动方案》的通知",
+      "last_date": "2026-11-03",
+      "last_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261103_1408504.html",
+      "last_publisher": "国家发展改革委"
     },
     {
       "name": "碳排放双控",
@@ -1008,7 +1008,7 @@
       "name": "工业和信息化部",
       "adapter": "browser",
       "ok": true,
-      "candidates": 5,
+      "candidates": 4,
       "hit": 1,
       "error": "",
       "group": "部委"
@@ -1053,7 +1053,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 544,
+      "candidates": 545,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1063,7 +1063,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 72,
-      "hit": 4,
+      "hit": 6,
       "error": "",
       "group": "部委"
     },
@@ -1071,7 +1071,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 236,
+      "candidates": 234,
       "hit": 2,
       "error": "",
       "group": "部委"
@@ -1089,7 +1089,7 @@
       "name": "国家统计局",
       "adapter": "html",
       "ok": true,
-      "candidates": 83,
+      "candidates": 85,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1288,7 +1288,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 68,
-      "hit": 2,
+      "hit": 1,
       "error": "RuntimeError: HTTP 200, 296B",
       "group": "地方"
     },
@@ -1449,7 +1449,7 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 318,
+      "candidates": 313,
       "hit": 2,
       "error": "",
       "group": "地方"
@@ -1501,38 +1501,6 @@
     }
   ],
   "reference": [
-    {
-      "title": "商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告",
-      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_e1ae398b03e445b2b3c2201f79890cd1.html",
-      "date_hint": "",
-      "date": "2026-11-28",
-      "doc_no": "",
-      "publisher": "商务部",
-      "region": "国家",
-      "level": "部委",
-      "source": "商务部",
-      "nature": "正式发文",
-      "type": "",
-      "domains": [
-        "全国碳市场"
-      ],
-      "points": [
-        {
-          "label": "奖惩监管",
-          "text": "对未按时交纳中标保证金及浪费配额的企业将按招标办法的有关规定进行相应处罚"
-        },
-        {
-          "label": "其他要求",
-          "text": "凡满足蔺草及蔺草制品出口配额投标企业资质标准的企业均可申请参加资格审核"
-        },
-        {
-          "label": "其他要求",
-          "text": "企业每次申领出口许可证前，按领证配额数量缴纳相应配额的中标金余额"
-        }
-      ],
-      "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准"
-    },
     {
       "title": "【已结束】 关于CNAS-RL01《实验室认可规则》等四份文件修订公开征求意见的通知",
       "url": "https://www.cnas.org.cn/zxzx/zqyj/art/2026/art_97f443bc0eba4c9bab598aadf6f6a928.html",
@@ -1833,6 +1801,25 @@
       ],
       "attach_only": false,
       "note": ""
+    },
+    {
+      "title": "关于印发《实施全面节约战略行动方案》的通知",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261103_1408504.html",
+      "date_hint": "2026-11-03",
+      "date": "2026-11-03",
+      "doc_no": "发改环资〔2026〕1424号",
+      "publisher": "国家发展改革委",
+      "region": "国家",
+      "level": "部委",
+      "source": "国家发展改革委",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "碳达峰碳中和"
+      ],
+      "points": [],
+      "attach_only": true,
+      "note": "正文以 PDF/OFD 附件发布，无网页正文可摘抄"
     }
   ],
   "items": [
@@ -2178,6 +2165,40 @@
       "week": "第二周（11—17日）"
     },
     {
+      "title": "商务部关于下达2027年农产品出口配额第一次分配数量的通知",
+      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_a42e83e93e9e46f197a0409ad5193437.html",
+      "date_hint": "",
+      "date": "2026-12-14",
+      "doc_no": "商贸函〔2026〕613号",
+      "publisher": "商务部",
+      "region": "国家",
+      "level": "部委",
+      "source": "商务部",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "全国碳市场"
+      ],
+      "points": [
+        {
+          "label": "奖惩监管",
+          "text": "近三年发生人员重伤或死亡的生产安全事故的企业，不得参与配额分配"
+        },
+        {
+          "label": "其他要求",
+          "text": "对获得供港澳小麦粉出口配额的企业，有关地方商务主管部门要参照上述要求进行安全生产监督管理"
+        },
+        {
+          "label": "奖惩监管",
+          "text": "关出口许可证发证机构在出口许可证备注栏内加注“限于出口至香港，不得转口”或“限于出口至澳门，不得转口”"
+        }
+      ],
+      "attach_only": false,
+      "note": "",
+      "no": 13,
+      "week": "第二周（11—17日）"
+    },
+    {
       "title": "市场监管总局关于印发《认证认可检验检测优质高效发展“十五五”规划》的通知",
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_4565e2bfa3c34108995c64825cbb8307.html",
       "date_hint": "",
@@ -2216,7 +2237,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 13,
+      "no": 14,
       "week": "第二周（11—17日）"
     },
     {
@@ -2242,7 +2263,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 14,
+      "no": 15,
       "week": "第二周（11—17日）"
     },
     {
@@ -2268,7 +2289,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 15,
+      "no": 16,
       "week": "第二周（11—17日）"
     },
     {
@@ -2302,7 +2323,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 16,
+      "no": 17,
       "week": "第二周（11—17日）"
     },
     {
@@ -2336,7 +2357,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 17,
+      "no": 18,
       "week": "第二周（11—17日）"
     },
     {
@@ -2357,7 +2378,7 @@
       "points": [],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 18,
+      "no": 19,
       "week": "第二周（11—17日）"
     },
     {
@@ -2383,7 +2404,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 19,
+      "no": 20,
       "week": "第二周（11—17日）"
     },
     {
@@ -2404,7 +2425,7 @@
       "points": [],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 20,
+      "no": 21,
       "week": "第三周（18—24日）"
     },
     {
@@ -2438,47 +2459,13 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 21,
-      "week": "第三周（18—24日）"
-    },
-    {
-      "title": "商务部关于下达2027年农产品出口配额第一次分配数量的通知",
-      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_7f508d2d369d4ffdac65dc0ed2f80df3.html",
-      "date_hint": "2026-12-18",
-      "date": "2026-12-18",
-      "doc_no": "商贸函〔2026〕613号",
-      "publisher": "商务部",
-      "region": "国家",
-      "level": "部委",
-      "source": "商务部",
-      "nature": "正式发文",
-      "type": "",
-      "domains": [
-        "全国碳市场"
-      ],
-      "points": [
-        {
-          "label": "奖惩监管",
-          "text": "近三年发生人员重伤或死亡的生产安全事故的企业，不得参与配额分配"
-        },
-        {
-          "label": "其他要求",
-          "text": "对获得供港澳小麦粉出口配额的企业，有关地方商务主管部门要参照上述要求进行安全生产监督管理"
-        },
-        {
-          "label": "奖惩监管",
-          "text": "关出口许可证发证机构在出口许可证备注栏内加注“限于出口至香港，不得转口”或“限于出口至澳门，不得转口”"
-        }
-      ],
-      "attach_only": false,
-      "note": "",
       "no": 22,
       "week": "第三周（18—24日）"
     },
     {
       "title": "年甘草及甘草制品出口配额公开招标投标企业名单",
-      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_46dadcea615942f5a83216c7dc222841.html",
-      "date_hint": "2026-12-18",
+      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_d5741ba2977444d9ab900a6912826242.html",
+      "date_hint": "",
       "date": "2026-12-18",
       "doc_no": "商贸轻纺医函〔2026〕208号",
       "publisher": "商务部",
