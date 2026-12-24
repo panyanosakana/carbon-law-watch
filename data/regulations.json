@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-23 12:48:37",
-  "count": 27,
+  "updated_at": "2026-12-24 12:53:55",
+  "count": 26,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -92,7 +92,7 @@
         "绿色供应链",
         "绿色设计"
       ],
-      "candidates": 9,
+      "candidates": 8,
       "hits": 2,
       "status": "有新增"
     },
@@ -118,7 +118,7 @@
         "重点行业"
       ],
       "candidates": 8,
-      "hits": 2,
+      "hits": 1,
       "status": "有新增"
     },
     {
@@ -502,10 +502,9 @@
       },
       {
         "name": "江苏",
-        "count": 2,
+        "count": 1,
         "ids": [
-          26,
-          27
+          26
         ]
       },
       {
@@ -566,7 +565,7 @@
         "name": "碳达峰碳中和",
         "count": 1,
         "ids": [
-          27
+          26
         ],
         "status": "有"
       },
@@ -625,16 +624,15 @@
           6,
           22,
           25,
-          27
+          26
         ],
         "status": "有"
       },
       {
         "name": "节能降碳",
-        "count": 2,
+        "count": 1,
         "ids": [
-          7,
-          26
+          7
         ],
         "status": "有"
       },
@@ -949,7 +947,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "16 条文件未在网页正文体现文号",
+      "item": "15 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -976,7 +974,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 162,
+      "candidates": 164,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -1012,7 +1010,7 @@
       "name": "工业和信息化部",
       "adapter": "browser",
       "ok": true,
-      "candidates": 3,
+      "candidates": 4,
       "hit": 1,
       "error": "",
       "group": "部委"
@@ -1057,7 +1055,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 544,
+      "candidates": 546,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1075,7 +1073,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 236,
+      "candidates": 238,
       "hit": 2,
       "error": "",
       "group": "部委"
@@ -1282,7 +1280,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 65,
+      "candidates": 64,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1346,7 +1344,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 95,
-      "hit": 2,
+      "hit": 1,
       "error": "",
       "group": "地方"
     },
@@ -1453,7 +1451,7 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 315,
+      "candidates": 317,
       "hit": 2,
       "error": "",
       "group": "地方"
@@ -1471,7 +1469,7 @@
       "name": "福建省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 182,
+      "candidates": 186,
       "hit": 5,
       "error": "",
       "group": "地方"
@@ -2552,7 +2550,7 @@
     {
       "title": "国家级零碳工厂、零碳算力设施建设名单（第一批）公示",
       "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_69195759a60344949c5d60b3375daa72.html",
-      "date_hint": "2026-12-21",
+      "date_hint": "",
       "date": "2026-12-21",
       "doc_no": "",
       "publisher": "工业和信息化部",
@@ -2568,40 +2566,6 @@
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
       "no": 25,
-      "week": "第三周（18—24日）"
-    },
-    {
-      "title": "关于苏州市本级工业技改固定资产投资项目节能审查委托评审服务商（2027年）公开遴选的公告",
-      "url": "https://gxj.suzhou.gov.cn/szeic/ggl/202612/84a876b3a4054d50bf04897fc1743d59.shtml",
-      "date_hint": "2026-12-21",
-      "date": "2026-12-21",
-      "doc_no": "",
-      "publisher": "苏州市工业和信息化局",
-      "region": "江苏",
-      "level": "地方",
-      "source": "苏州市工信局",
-      "nature": "正式发文",
-      "type": "",
-      "domains": [
-        "节能降碳"
-      ],
-      "points": [
-        {
-          "label": "目标任务",
-          "text": "入选的承担单位，在每次接到苏州市工信局委托的节能评审任务后，签订节能审查委托评审协议（节能报告评审费用按报价），正式确定评审方案和相关事宜"
-        },
-        {
-          "label": "时限程序",
-          "text": "申请单位需通过邮寄方式密封提交《固定资产投资项目节能审查委托评审服务商申报书》（一份）、《苏州市本级工业技改固定资产投资项目节能审查委托评审服务商基本情况汇总表》（五份）、U盘或光盘形式电子档（一份，含申报书和汇总表的PDF盖章扫描版及汇总表的e…"
-        },
-        {
-          "label": "其他要求",
-          "text": "具有独立法人资格的节能评审服务商（本项目不接受联合体投标）"
-        }
-      ],
-      "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 26,
       "week": "第三周（18—24日）"
     },
     {
@@ -2636,7 +2600,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 27,
+      "no": 26,
       "week": "第三周（18—24日）"
     }
   ]
