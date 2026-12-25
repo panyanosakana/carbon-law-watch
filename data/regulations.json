@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-24 12:53:55",
-  "count": 26,
+  "updated_at": "2026-12-25 12:40:17",
+  "count": 25,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -45,8 +45,8 @@
         "清缴",
         "扩围"
       ],
-      "candidates": 30,
-      "hits": 3,
+      "candidates": 32,
+      "hits": 4,
       "status": "有新增"
     },
     {
@@ -92,7 +92,7 @@
         "绿色供应链",
         "绿色设计"
       ],
-      "candidates": 8,
+      "candidates": 7,
       "hits": 2,
       "status": "有新增"
     },
@@ -129,8 +129,8 @@
         "工业固废",
         "资源综合利用"
       ],
-      "candidates": 3,
-      "hits": 3,
+      "candidates": 1,
+      "hits": 1,
       "status": "有新增"
     },
     {
@@ -364,7 +364,7 @@
         "count": 1,
         "status": "有独立发文",
         "ids": [
-          25
+          23
         ],
         "note": ""
       },
@@ -374,10 +374,10 @@
         "status": "有独立发文",
         "ids": [
           5,
-          17,
-          20,
-          23,
-          24
+          15,
+          18,
+          21,
+          22
         ],
         "note": ""
       },
@@ -394,7 +394,7 @@
         "status": "有独立发文",
         "ids": [
           9,
-          19
+          17
         ],
         "note": ""
       },
@@ -404,18 +404,19 @@
         "status": "有独立发文",
         "ids": [
           13,
-          16
+          14
         ],
         "note": ""
       },
       {
         "name": "商务部",
-        "count": 3,
+        "count": 4,
         "status": "有独立发文",
         "ids": [
           8,
           12,
-          21
+          19,
+          25
         ],
         "note": ""
       }
@@ -439,7 +440,7 @@
         "name": "北京",
         "count": 1,
         "ids": [
-          18
+          16
         ]
       },
       {
@@ -449,7 +450,7 @@
       },
       {
         "name": "国家",
-        "count": 15,
+        "count": 16,
         "ids": [
           1,
           5,
@@ -458,13 +459,14 @@
           10,
           12,
           13,
-          16,
+          14,
+          15,
           17,
+          18,
           19,
-          20,
           21,
+          22,
           23,
-          24,
           25
         ]
       },
@@ -504,7 +506,7 @@
         "name": "江苏",
         "count": 1,
         "ids": [
-          26
+          24
         ]
       },
       {
@@ -529,11 +531,8 @@
       },
       {
         "name": "湖北",
-        "count": 2,
-        "ids": [
-          14,
-          15
-        ]
+        "count": 0,
+        "ids": []
       },
       {
         "name": "福建",
@@ -541,7 +540,7 @@
         "ids": [
           6,
           7,
-          22
+          20
         ]
       },
       {
@@ -565,7 +564,7 @@
         "name": "碳达峰碳中和",
         "count": 1,
         "ids": [
-          26
+          24
         ],
         "status": "有"
       },
@@ -577,11 +576,12 @@
       },
       {
         "name": "全国碳市场",
-        "count": 3,
+        "count": 4,
         "ids": [
           8,
           12,
-          21
+          19,
+          25
         ],
         "status": "有"
       },
@@ -589,10 +589,10 @@
         "name": "CCER与碳信用",
         "count": 4,
         "ids": [
-          17,
-          20,
-          23,
-          24
+          15,
+          18,
+          21,
+          22
         ],
         "status": "有"
       },
@@ -613,7 +613,7 @@
         "count": 2,
         "ids": [
           11,
-          18
+          16
         ],
         "status": "有"
       },
@@ -622,9 +622,9 @@
         "count": 4,
         "ids": [
           6,
-          22,
-          25,
-          26
+          20,
+          23,
+          24
         ],
         "status": "有"
       },
@@ -638,11 +638,9 @@
       },
       {
         "name": "工业节能与综合利用",
-        "count": 3,
+        "count": 1,
         "ids": [
-          2,
-          14,
-          15
+          2
         ],
         "status": "有"
       },
@@ -680,8 +678,8 @@
         "count": 3,
         "ids": [
           9,
-          19,
-          24
+          17,
+          22
         ],
         "status": "有"
       },
@@ -735,7 +733,7 @@
         "name": "碳计量与能源计量",
         "count": 1,
         "ids": [
-          16
+          14
         ],
         "status": "有"
       },
@@ -915,10 +913,6 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "信息源：广东省工信厅",
-      "status": "未采集成功（discover:RuntimeError; RuntimeError: ConnectionError）"
-    },
-    {
       "item": "信息源：深圳市工信局",
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
@@ -947,7 +941,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "15 条文件未在网页正文体现文号",
+      "item": "13 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -974,7 +968,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 164,
+      "candidates": 165,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -1001,7 +995,7 @@
       "name": "国家发展改革委",
       "adapter": "html",
       "ok": true,
-      "candidates": 252,
+      "candidates": 255,
       "hit": 2,
       "error": "",
       "group": "部委"
@@ -1055,7 +1049,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 546,
+      "candidates": 545,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1065,7 +1059,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 72,
-      "hit": 6,
+      "hit": 8,
       "error": "",
       "group": "部委"
     },
@@ -1073,7 +1067,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 238,
+      "candidates": 235,
       "hit": 2,
       "error": "",
       "group": "部委"
@@ -1100,7 +1094,7 @@
       "name": "中国人民银行",
       "adapter": "html",
       "ok": true,
-      "candidates": 117,
+      "candidates": 116,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1217,8 +1211,8 @@
       "name": "北京市经信局",
       "adapter": "html",
       "ok": true,
-      "candidates": 144,
-      "hit": 3,
+      "candidates": 143,
+      "hit": 2,
       "error": "",
       "group": "地方"
     },
@@ -1280,7 +1274,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 64,
+      "candidates": 63,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1360,10 +1354,10 @@
     {
       "name": "广东省工信厅",
       "adapter": "html",
-      "ok": false,
-      "candidates": 0,
+      "ok": true,
+      "candidates": 121,
       "hit": 0,
-      "error": "discover:RuntimeError; RuntimeError: ConnectionError",
+      "error": "",
       "group": "地方"
     },
     {
@@ -1433,7 +1427,7 @@
       "name": "宁夏工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 129,
+      "candidates": 130,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1451,8 +1445,8 @@
       "name": "湖北省经信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 317,
-      "hit": 2,
+      "candidates": 316,
+      "hit": 0,
       "error": "",
       "group": "地方"
     },
@@ -2222,58 +2216,6 @@
       "week": "第二周（11—17日）"
     },
     {
-      "title": "关于保康楚烽化工有限公司200万吨/年磷石膏综合利用项目产能置换方案的公示",
-      "url": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gsgg/202612/t20261214_6146674.shtml",
-      "date_hint": "2026-12-14",
-      "date": "2026-12-14",
-      "doc_no": "",
-      "publisher": "湖北省经济和信息化厅",
-      "region": "湖北",
-      "level": "地方",
-      "source": "湖北省经信厅",
-      "nature": "公示/名单",
-      "type": "",
-      "domains": [
-        "工业节能与综合利用"
-      ],
-      "points": [
-        {
-          "label": "其他要求",
-          "text": "按照工业和信息化部《关于印发〈水泥玻璃行业产能置换实施办法（2024年本）〉的通知》（工信部原〔2024〕206号）有关规定，现对保康楚烽化工有限公司200万吨/年磷石膏综合利用项目产能置换方案予以公示"
-        }
-      ],
-      "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 14,
-      "week": "第二周（11—17日）"
-    },
-    {
-      "title": "关于宜都兴华化工有限公司200万吨/年磷石膏资源化综合利用项目产能置换方案...",
-      "url": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gsgg/202612/t20261214_6146679.shtml",
-      "date_hint": "2026-12-14",
-      "date": "2026-12-14",
-      "doc_no": "",
-      "publisher": "湖北省经济和信息化厅",
-      "region": "湖北",
-      "level": "地方",
-      "source": "湖北省经信厅",
-      "nature": "正式发文",
-      "type": "",
-      "domains": [
-        "工业节能与综合利用"
-      ],
-      "points": [
-        {
-          "label": "其他要求",
-          "text": "按照工业和信息化部《关于印发〈水泥玻璃行业产能置换实施办法（2024年本）〉的通知》（工信部原〔2024〕206号）有关规定，现对宜都兴华化工有限公司200万吨/年磷石膏资源化综合利用项目产能置换方案予以公示"
-        }
-      ],
-      "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 15,
-      "week": "第二周（11—17日）"
-    },
-    {
       "title": "市场监管总局办公厅关于做好2027年国家计量技术规范制定、修订及宣贯工作的通知",
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2026/art_8c0ac1eee8c54406ab715816ede24c23.html",
       "date_hint": "",
@@ -2304,7 +2246,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 16,
+      "no": 14,
       "week": "第二周（11—17日）"
     },
     {
@@ -2338,7 +2280,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 17,
+      "no": 15,
       "week": "第二周（11—17日）"
     },
     {
@@ -2364,7 +2306,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 18,
+      "no": 16,
       "week": "第二周（11—17日）"
     },
     {
@@ -2385,7 +2327,7 @@
       "points": [],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 19,
+      "no": 17,
       "week": "第三周（18—24日）"
     },
     {
@@ -2419,7 +2361,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 20,
+      "no": 18,
       "week": "第三周（18—24日）"
     },
     {
@@ -2445,7 +2387,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 21,
+      "no": 19,
       "week": "第三周（18—24日）"
     },
     {
@@ -2475,7 +2417,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 22,
+      "no": 20,
       "week": "第三周（18—24日）"
     },
     {
@@ -2509,7 +2451,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 23,
+      "no": 21,
       "week": "第三周（18—24日）"
     },
     {
@@ -2544,7 +2486,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 24,
+      "no": 22,
       "week": "第三周（18—24日）"
     },
     {
@@ -2565,7 +2507,7 @@
       "points": [],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 25,
+      "no": 23,
       "week": "第三周（18—24日）"
     },
     {
@@ -2600,7 +2542,33 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 26,
+      "no": 24,
+      "week": "第三周（18—24日）"
+    },
+    {
+      "title": "关于公示2027年食糖进口关税配额拟分配企业名单的通知",
+      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_4adf0d33e14749a687bc34ed1fd5025e.html",
+      "date_hint": "",
+      "date": "2026-12-24",
+      "doc_no": "商贸农函〔2026〕230号",
+      "publisher": "商务部",
+      "region": "国家",
+      "level": "部委",
+      "source": "商务部",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "全国碳市场"
+      ],
+      "points": [
+        {
+          "label": "其他要求",
+          "text": "公示期内，如对申请企业资格有异议，请将书面意见（含联系方式）送达商务部外贸司"
+        }
+      ],
+      "attach_only": false,
+      "note": "",
+      "no": 25,
       "week": "第三周（18—24日）"
     }
   ]
