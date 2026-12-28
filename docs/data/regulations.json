@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-27 12:21:09",
-  "count": 25,
+  "updated_at": "2026-12-28 12:49:55",
+  "count": 24,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -104,8 +104,8 @@
         "近零碳",
         "零碳算力"
       ],
-      "candidates": 8,
-      "hits": 4,
+      "candidates": 7,
+      "hits": 3,
       "status": "有新增"
     },
     {
@@ -129,7 +129,7 @@
         "工业固废",
         "资源综合利用"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "hits": 1,
       "status": "有新增"
     },
@@ -214,7 +214,7 @@
         "回收体系",
         "废旧"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -250,7 +250,7 @@
         "梯次利用",
         "电池回收"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -361,12 +361,10 @@
       },
       {
         "name": "工业和信息化部",
-        "count": 1,
-        "status": "有独立发文",
-        "ids": [
-          23
-        ],
-        "note": ""
+        "count": 0,
+        "status": "△ 无独立对口发文",
+        "ids": [],
+        "note": "本月未检索到该部门单独发文"
       },
       {
         "name": "生态环境部",
@@ -416,7 +414,7 @@
           8,
           12,
           20,
-          25
+          24
         ],
         "note": ""
       }
@@ -450,7 +448,7 @@
       },
       {
         "name": "国家",
-        "count": 16,
+        "count": 15,
         "ids": [
           1,
           5,
@@ -466,8 +464,7 @@
           19,
           20,
           22,
-          23,
-          25
+          24
         ]
       },
       {
@@ -506,7 +503,7 @@
         "name": "江苏",
         "count": 1,
         "ids": [
-          24
+          23
         ]
       },
       {
@@ -564,7 +561,7 @@
         "name": "碳达峰碳中和",
         "count": 1,
         "ids": [
-          24
+          23
         ],
         "status": "有"
       },
@@ -581,7 +578,7 @@
           8,
           12,
           20,
-          25
+          24
         ],
         "status": "有"
       },
@@ -619,12 +616,11 @@
       },
       {
         "name": "零碳工厂与园区",
-        "count": 4,
+        "count": 3,
         "ids": [
           6,
           21,
-          23,
-          24
+          23
         ],
         "status": "有"
       },
@@ -929,6 +925,10 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
+      "item": "信息源：湖北省经信厅",
+      "status": "未采集成功（discover:RuntimeError; RuntimeError: ConnectionError）"
+    },
+    {
       "item": "信息源：河南省工信厅",
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
@@ -941,7 +941,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "13 条文件未在网页正文体现文号",
+      "item": "12 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -968,7 +968,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 164,
+      "candidates": 165,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -1004,8 +1004,8 @@
       "name": "工业和信息化部",
       "adapter": "browser",
       "ok": true,
-      "candidates": 4,
-      "hit": 1,
+      "candidates": 55,
+      "hit": 0,
       "error": "",
       "group": "部委"
     },
@@ -1049,7 +1049,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 547,
+      "candidates": 546,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1067,7 +1067,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 237,
+      "candidates": 236,
       "hit": 2,
       "error": "",
       "group": "部委"
@@ -1085,7 +1085,7 @@
       "name": "国家统计局",
       "adapter": "html",
       "ok": true,
-      "candidates": 83,
+      "candidates": 82,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1274,7 +1274,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 63,
+      "candidates": 62,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1427,7 +1427,7 @@
       "name": "宁夏工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 130,
+      "candidates": 131,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1444,10 +1444,10 @@
     {
       "name": "湖北省经信厅",
       "adapter": "html",
-      "ok": true,
-      "candidates": 318,
+      "ok": false,
+      "candidates": 0,
       "hit": 0,
-      "error": "",
+      "error": "discover:RuntimeError; RuntimeError: ConnectionError",
       "group": "地方"
     },
     {
@@ -2490,27 +2490,6 @@
       "week": "第三周（18—24日）"
     },
     {
-      "title": "国家级零碳工厂、零碳算力设施建设名单（第一批）公示",
-      "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_69195759a60344949c5d60b3375daa72.html",
-      "date_hint": "",
-      "date": "2026-12-21",
-      "doc_no": "",
-      "publisher": "工业和信息化部",
-      "region": "国家",
-      "level": "部委",
-      "source": "工业和信息化部",
-      "nature": "公示/名单",
-      "type": "",
-      "domains": [
-        "零碳工厂与园区"
-      ],
-      "points": [],
-      "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 23,
-      "week": "第三周（18—24日）"
-    },
-    {
       "title": "双碳引领，向绿而行！苏州两家企业入选第一批国家级零碳工厂建设名单",
       "url": "https://gxj.suzhou.gov.cn/szeic/gzdt/202612/52140917a80e4d8f84989d1568e42276.shtml",
       "date_hint": "2026-12-22",
@@ -2542,7 +2521,7 @@
       ],
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 24,
+      "no": 23,
       "week": "第三周（18—24日）"
     },
     {
@@ -2568,7 +2547,7 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 25,
+      "no": 24,
       "week": "第三周（18—24日）"
     }
   ]
