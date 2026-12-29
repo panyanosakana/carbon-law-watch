@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-28 12:49:55",
-  "count": 24,
+  "updated_at": "2026-12-29 13:56:48",
+  "count": 25,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -20,8 +20,8 @@
         "碳达峰碳中和"
       ],
       "candidates": 4,
-      "hits": 1,
-      "status": "有新增"
+      "hits": 0,
+      "status": "有候选未入库"
     },
     {
       "name": "碳排放双控",
@@ -105,7 +105,7 @@
         "零碳算力"
       ],
       "candidates": 7,
-      "hits": 3,
+      "hits": 2,
       "status": "有新增"
     },
     {
@@ -130,7 +130,7 @@
         "资源综合利用"
       ],
       "candidates": 2,
-      "hits": 1,
+      "hits": 2,
       "status": "有新增"
     },
     {
@@ -214,7 +214,7 @@
         "回收体系",
         "废旧"
       ],
-      "candidates": 3,
+      "candidates": 2,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -250,7 +250,7 @@
         "梯次利用",
         "电池回收"
       ],
-      "candidates": 3,
+      "candidates": 2,
       "hits": 0,
       "status": "有候选未入库"
     },
@@ -290,8 +290,8 @@
         "能源计量",
         "计量"
       ],
-      "candidates": 6,
-      "hits": 1,
+      "candidates": 7,
+      "hits": 2,
       "status": "有新增"
     },
     {
@@ -325,7 +325,7 @@
         "合格评定",
         "认可规则"
       ],
-      "candidates": 7,
+      "candidates": 6,
       "hits": 2,
       "status": "有新增"
     },
@@ -398,11 +398,12 @@
       },
       {
         "name": "市场监管总局",
-        "count": 2,
+        "count": 3,
         "status": "有独立发文",
         "ids": [
           13,
-          14
+          14,
+          25
         ],
         "note": ""
       },
@@ -414,7 +415,7 @@
           8,
           12,
           20,
-          24
+          23
         ],
         "note": ""
       }
@@ -448,7 +449,7 @@
       },
       {
         "name": "国家",
-        "count": 15,
+        "count": 16,
         "ids": [
           1,
           5,
@@ -464,7 +465,8 @@
           19,
           20,
           22,
-          24
+          23,
+          25
         ]
       },
       {
@@ -501,10 +503,8 @@
       },
       {
         "name": "江苏",
-        "count": 1,
-        "ids": [
-          23
-        ]
+        "count": 0,
+        "ids": []
       },
       {
         "name": "江西",
@@ -528,8 +528,10 @@
       },
       {
         "name": "湖北",
-        "count": 0,
-        "ids": []
+        "count": 1,
+        "ids": [
+          24
+        ]
       },
       {
         "name": "福建",
@@ -559,11 +561,9 @@
     "domains": [
       {
         "name": "碳达峰碳中和",
-        "count": 1,
-        "ids": [
-          23
-        ],
-        "status": "有"
+        "count": 0,
+        "ids": [],
+        "status": "本月未检索到"
       },
       {
         "name": "碳排放双控",
@@ -578,7 +578,7 @@
           8,
           12,
           20,
-          24
+          23
         ],
         "status": "有"
       },
@@ -616,11 +616,10 @@
       },
       {
         "name": "零碳工厂与园区",
-        "count": 3,
+        "count": 2,
         "ids": [
           6,
-          21,
-          23
+          21
         ],
         "status": "有"
       },
@@ -634,9 +633,10 @@
       },
       {
         "name": "工业节能与综合利用",
-        "count": 1,
+        "count": 2,
         "ids": [
-          2
+          2,
+          24
         ],
         "status": "有"
       },
@@ -727,9 +727,10 @@
       },
       {
         "name": "碳计量与能源计量",
-        "count": 1,
+        "count": 2,
         "ids": [
-          14
+          14,
+          25
         ],
         "status": "有"
       },
@@ -763,6 +764,13 @@
     ]
   },
   "no_hit_domains": [
+    {
+      "name": "碳达峰碳中和",
+      "last_title": "关于印发《实施全面节约战略行动方案》的通知",
+      "last_date": "2026-11-03",
+      "last_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261103_1408504.html",
+      "last_publisher": "国家发展改革委"
+    },
     {
       "name": "碳排放双控",
       "last_title": "",
@@ -925,10 +933,6 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "信息源：湖北省经信厅",
-      "status": "未采集成功（discover:RuntimeError; RuntimeError: ConnectionError）"
-    },
-    {
       "item": "信息源：河南省工信厅",
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
@@ -941,7 +945,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "12 条文件未在网页正文体现文号",
+      "item": "13 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -968,7 +972,7 @@
       "name": "全国人大网",
       "adapter": "html",
       "ok": true,
-      "candidates": 165,
+      "candidates": 166,
       "hit": 0,
       "error": "",
       "group": "顶层"
@@ -1004,7 +1008,7 @@
       "name": "工业和信息化部",
       "adapter": "browser",
       "ok": true,
-      "candidates": 55,
+      "candidates": 3,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1067,7 +1071,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 236,
+      "candidates": 239,
       "hit": 2,
       "error": "",
       "group": "部委"
@@ -1077,7 +1081,7 @@
       "adapter": "browser",
       "ok": true,
       "candidates": 42,
-      "hit": 2,
+      "hit": 3,
       "error": "",
       "group": "部委"
     },
@@ -1274,7 +1278,7 @@
       "name": "山东省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 62,
+      "candidates": 63,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1338,7 +1342,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 95,
-      "hit": 1,
+      "hit": 0,
       "error": "",
       "group": "地方"
     },
@@ -1444,10 +1448,10 @@
     {
       "name": "湖北省经信厅",
       "adapter": "html",
-      "ok": false,
-      "candidates": 0,
-      "hit": 0,
-      "error": "discover:RuntimeError; RuntimeError: ConnectionError",
+      "ok": true,
+      "candidates": 317,
+      "hit": 1,
+      "error": "",
       "group": "地方"
     },
     {
@@ -1463,7 +1467,7 @@
       "name": "福建省工信厅",
       "adapter": "html",
       "ok": true,
-      "candidates": 186,
+      "candidates": 185,
       "hit": 5,
       "error": "",
       "group": "地方"
@@ -2490,41 +2494,6 @@
       "week": "第三周（18—24日）"
     },
     {
-      "title": "双碳引领，向绿而行！苏州两家企业入选第一批国家级零碳工厂建设名单",
-      "url": "https://gxj.suzhou.gov.cn/szeic/gzdt/202612/52140917a80e4d8f84989d1568e42276.shtml",
-      "date_hint": "2026-12-22",
-      "date": "2026-12-22",
-      "doc_no": "",
-      "publisher": "苏州市工业和信息化局",
-      "region": "江苏",
-      "level": "地方",
-      "source": "苏州市工信局",
-      "nature": "公示/名单",
-      "type": "",
-      "domains": [
-        "碳达峰碳中和",
-        "零碳工厂与园区"
-      ],
-      "points": [
-        {
-          "label": "目标任务",
-          "text": "下一步，市工信局将加强对入围企业的跟踪，指导企业细化建设方案、明确路线图和时间表，推动企业按期高质量完成国家级零碳工厂建设任务，及时总结可复制、可推广的经验做法"
-        },
-        {
-          "label": "其他要求",
-          "text": "同时放大标杆示范效应，加强专题培训、产业对接和政策支持，推动更多企业对标零碳工厂建设标准，实施节能降碳改造，促进低碳创建由单点工厂向产业链、产业园区延伸，以工业深度降碳赋能制造业高质量发展"
-        },
-        {
-          "label": "其他要求",
-          "text": "省级以上绿色工厂数量长期居全省首位，为争创国家级零碳工厂储备了优质主体，成绩来之不易"
-        }
-      ],
-      "attach_only": false,
-      "note": "文号未在网页正文中体现，以正式文本为准",
-      "no": 23,
-      "week": "第三周（18—24日）"
-    },
-    {
       "title": "关于公示2027年食糖进口关税配额拟分配企业名单的通知",
       "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_4adf0d33e14749a687bc34ed1fd5025e.html",
       "date_hint": "",
@@ -2547,8 +2516,55 @@
       ],
       "attach_only": false,
       "note": "",
-      "no": 24,
+      "no": 23,
       "week": "第三周（18—24日）"
+    },
+    {
+      "title": "关于宜都兴华化工有限公司200万吨/年磷石膏资源化综合利用项目产能置换方案...",
+      "url": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gsgg/202612/t20261227_6154362.shtml",
+      "date_hint": "2026-12-27",
+      "date": "2026-12-27",
+      "doc_no": "",
+      "publisher": "湖北省经济和信息化厅",
+      "region": "湖北",
+      "level": "地方",
+      "source": "湖北省经信厅",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "工业节能与综合利用"
+      ],
+      "points": [],
+      "attach_only": true,
+      "note": "正文以 PDF/OFD 附件发布，无网页正文可摘抄；文号未在网页正文中体现，以正式文本为准",
+      "no": 24,
+      "week": "第四周（25日—月末）"
+    },
+    {
+      "title": "市场监管总局办公厅关于 征集2027年国家计量比对项目的函",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2026/art_64fc243b00384ff7ac55f9fdf59dcab7.html",
+      "date_hint": "2026-12-28",
+      "date": "2026-12-28",
+      "doc_no": "",
+      "publisher": "市场监管总局",
+      "region": "国家",
+      "level": "部委",
+      "source": "市场监管总局",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "碳计量与能源计量"
+      ],
+      "points": [
+        {
+          "label": "时限程序",
+          "text": "申报的主导实验室需为独立法人，相关国家计量基准、计量标准或标准物质等符合计量比对要求，传递标准（样品）或参考值需溯源至国家计量基准、社会公用计量标准、国家一级标准物质，或其他国际互认的校准与测量能力"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 25,
+      "week": "第四周（25日—月末）"
     }
   ]
 }
