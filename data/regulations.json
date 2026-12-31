@@ -5,8 +5,8 @@
   },
   "version": "V3",
   "month": "2026-12",
-  "updated_at": "2026-12-30 12:57:50",
-  "count": 29,
+  "updated_at": "2026-12-31 13:00:49",
+  "count": 32,
   "sort_rule": "按发布时间先后排列；同日按 中央 → 部委 → 地方；按月内自然周分节",
   "time_rule": "时间口径：成文日期优先，缺则用公开发布日期",
   "domain_stats": [
@@ -46,7 +46,7 @@
         "扩围"
       ],
       "candidates": 34,
-      "hits": 5,
+      "hits": 6,
       "status": "有新增"
     },
     {
@@ -58,8 +58,8 @@
         "方法学",
         "减排量"
       ],
-      "candidates": 6,
-      "hits": 4,
+      "candidates": 7,
+      "hits": 5,
       "status": "有新增"
     },
     {
@@ -104,7 +104,7 @@
         "近零碳",
         "零碳算力"
       ],
-      "candidates": 7,
+      "candidates": 6,
       "hits": 2,
       "status": "有新增"
     },
@@ -117,8 +117,8 @@
         "能效",
         "重点行业"
       ],
-      "candidates": 11,
-      "hits": 2,
+      "candidates": 13,
+      "hits": 3,
       "status": "有新增"
     },
     {
@@ -129,7 +129,7 @@
         "工业固废",
         "资源综合利用"
       ],
-      "candidates": 3,
+      "candidates": 4,
       "hits": 3,
       "status": "有新增"
     },
@@ -202,9 +202,9 @@
         "大宗固废",
         "资源循环"
       ],
-      "candidates": 0,
-      "hits": 0,
-      "status": "无候选"
+      "candidates": 2,
+      "hits": 1,
+      "status": "有新增"
     },
     {
       "name": "再生资源回收利用",
@@ -226,7 +226,7 @@
         "固废",
         "危废"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "hits": 1,
       "status": "有新增"
     },
@@ -314,9 +314,9 @@
         "气候披露",
         "信息披露"
       ],
-      "candidates": 1,
-      "hits": 0,
-      "status": "有候选未入库"
+      "candidates": 3,
+      "hits": 2,
+      "status": "有新增"
     },
     {
       "name": "认证认可与合格评定",
@@ -325,8 +325,8 @@
         "合格评定",
         "认可规则"
       ],
-      "candidates": 7,
-      "hits": 3,
+      "candidates": 6,
+      "hits": 2,
       "status": "有新增"
     },
     {
@@ -368,7 +368,7 @@
       },
       {
         "name": "生态环境部",
-        "count": 6,
+        "count": 7,
         "status": "有独立发文",
         "ids": [
           5,
@@ -376,16 +376,20 @@
           17,
           18,
           21,
-          28
+          28,
+          31
         ],
         "note": ""
       },
       {
         "name": "财政部",
-        "count": 0,
-        "status": "△ 无独立对口发文",
-        "ids": [],
-        "note": "本月未检索到该部门单独发文"
+        "count": 2,
+        "status": "有独立发文",
+        "ids": [
+          24,
+          25
+        ],
+        "note": ""
       },
       {
         "name": "国家能源局",
@@ -410,14 +414,15 @@
       },
       {
         "name": "商务部",
-        "count": 5,
+        "count": 6,
         "status": "有独立发文",
         "ids": [
           8,
           11,
           19,
           22,
-          23
+          23,
+          30
         ],
         "note": ""
       }
@@ -451,7 +456,7 @@
       },
       {
         "name": "国家",
-        "count": 19,
+        "count": 22,
         "ids": [
           1,
           5,
@@ -469,9 +474,12 @@
           22,
           23,
           24,
+          25,
           26,
           27,
-          28
+          28,
+          30,
+          31
         ]
       },
       {
@@ -535,18 +543,17 @@
       },
       {
         "name": "湖北",
-        "count": 1,
-        "ids": [
-          25
-        ]
+        "count": 0,
+        "ids": []
       },
       {
         "name": "福建",
-        "count": 3,
+        "count": 4,
         "ids": [
           6,
           7,
-          20
+          20,
+          32
         ]
       },
       {
@@ -580,24 +587,26 @@
       },
       {
         "name": "全国碳市场",
-        "count": 5,
+        "count": 6,
         "ids": [
           8,
           11,
           19,
           22,
-          23
+          23,
+          30
         ],
         "status": "有"
       },
       {
         "name": "CCER与碳信用",
-        "count": 4,
+        "count": 5,
         "ids": [
           14,
           17,
           18,
-          21
+          21,
+          31
         ],
         "status": "有"
       },
@@ -633,10 +642,11 @@
       },
       {
         "name": "节能降碳",
-        "count": 2,
+        "count": 3,
         "ids": [
           7,
-          28
+          28,
+          32
         ],
         "status": "有"
       },
@@ -645,8 +655,8 @@
         "count": 3,
         "ids": [
           2,
-          25,
-          29
+          29,
+          32
         ],
         "status": "有"
       },
@@ -691,9 +701,11 @@
       },
       {
         "name": "循环经济",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 1,
+        "ids": [
+          32
+        ],
+        "status": "有"
       },
       {
         "name": "再生资源回收利用",
@@ -752,16 +764,18 @@
       },
       {
         "name": "可持续披露ESG",
-        "count": 0,
-        "ids": [],
-        "status": "本月未检索到"
+        "count": 2,
+        "ids": [
+          24,
+          25
+        ],
+        "status": "有"
       },
       {
         "name": "认证认可与合格评定",
-        "count": 3,
+        "count": 2,
         "ids": [
           12,
-          24,
           27
         ],
         "status": "有"
@@ -818,13 +832,6 @@
       "last_publisher": ""
     },
     {
-      "name": "循环经济",
-      "last_title": "",
-      "last_date": "",
-      "last_url": "",
-      "last_publisher": ""
-    },
-    {
       "name": "再生资源回收利用",
       "last_title": "",
       "last_date": "",
@@ -854,13 +861,6 @@
     },
     {
       "name": "绿色金融与转型金融",
-      "last_title": "",
-      "last_date": "",
-      "last_url": "",
-      "last_publisher": ""
-    },
-    {
-      "name": "可持续披露ESG",
       "last_title": "",
       "last_date": "",
       "last_url": "",
@@ -956,7 +956,7 @@
       "status": "未采集成功（境外网络不可达，GitHub 运行时跳过（国内部署自动恢复））"
     },
     {
-      "item": "15 条文件未在网页正文体现文号",
+      "item": "16 条文件未在网页正文体现文号",
       "status": "以正式文本为准，已逐条标注"
     }
   ],
@@ -1010,7 +1010,7 @@
       "name": "国家发展改革委",
       "adapter": "html",
       "ok": true,
-      "candidates": 261,
+      "candidates": 263,
       "hit": 2,
       "error": "",
       "group": "部委"
@@ -1019,9 +1019,9 @@
       "name": "工业和信息化部",
       "adapter": "browser",
       "ok": true,
-      "candidates": 4,
+      "candidates": 3,
       "hit": 0,
-      "error": "Error: Page.content: Unable to retrieve content because the page is",
+      "error": "",
       "group": "部委"
     },
     {
@@ -1029,7 +1029,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 335,
-      "hit": 6,
+      "hit": 7,
       "error": "",
       "group": "部委"
     },
@@ -1038,7 +1038,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 26,
-      "hit": 0,
+      "hit": 2,
       "error": "",
       "group": "部委"
     },
@@ -1064,7 +1064,7 @@
       "name": "交通运输部",
       "adapter": "html",
       "ok": true,
-      "candidates": 546,
+      "candidates": 542,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1082,7 +1082,7 @@
       "name": "国家能源局",
       "adapter": "browser",
       "ok": true,
-      "candidates": 233,
+      "candidates": 238,
       "hit": 2,
       "error": "",
       "group": "部委"
@@ -1100,7 +1100,7 @@
       "name": "国家统计局",
       "adapter": "html",
       "ok": true,
-      "candidates": 82,
+      "candidates": 85,
       "hit": 0,
       "error": "",
       "group": "部委"
@@ -1128,7 +1128,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 47,
-      "hit": 2,
+      "hit": 1,
       "error": "",
       "group": "认证标准"
     },
@@ -1361,7 +1361,7 @@
       "name": "无锡市工信局",
       "adapter": "html",
       "ok": true,
-      "candidates": 53,
+      "candidates": 54,
       "hit": 0,
       "error": "",
       "group": "地方"
@@ -1461,7 +1461,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 317,
-      "hit": 1,
+      "hit": 0,
       "error": "",
       "group": "地方"
     },
@@ -1479,7 +1479,7 @@
       "adapter": "html",
       "ok": true,
       "candidates": 187,
-      "hit": 5,
+      "hit": 6,
       "error": "",
       "group": "地方"
     },
@@ -2547,28 +2547,40 @@
       "week": "第四周（25日—月末）"
     },
     {
-      "title": "年第27号公告 关于暂停西安高压电器研究院股份有限公司常规产品认证认可资格六个月的公告",
-      "url": "https://www.cnas.org.cn/zxzx/rkgg/art/2026/art_06162ada68a44ea28a36b54a329f9dbe.html",
-      "date_hint": "",
-      "date": "2026-12-25",
+      "title": "《〈企业可持续披露准则第1号——气候（试行）〉应用指南》印发",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007483.htm",
+      "date_hint": "2026-12-28",
+      "date": "2026-12-28",
       "doc_no": "",
-      "publisher": "中国合格评定国家认可委员会",
+      "publisher": "财政部",
       "region": "国家",
       "level": "部委",
-      "source": "CNAS",
+      "source": "财政部",
       "nature": "正式发文",
       "type": "",
       "domains": [
-        "认证认可与合格评定"
+        "可持续披露ESG"
       ],
       "points": [
         {
-          "label": "奖惩监管",
-          "text": "认可资格暂停后，该机构应将暂停信息及相关后果告知其受影响的客户，不得有不当延误"
+          "label": "目标任务",
+          "text": "关键假设，是指企业为实现转型计划目标所依赖的外部因素和前提条件，通常包括政策和监管要求、技术发展情况、客户需求、宏观经济环境等"
         },
         {
-          "label": "奖惩监管",
-          "text": "在被暂停认可资格期间，该机构不得以获准CNAS认可的名义，继续在上述认证领域内宣传其认可状态、开展对客户的初次认证和再认证活动"
+          "label": "适用范围",
+          "text": "企业在核算温室气体排放量时，应当根据适用的温室气体排放核算标准，收集核算所需的数据，包括直接计量的温室气体排放数据、活动数据、排放因子和其他必要参数"
+        },
+        {
+          "label": "目标任务",
+          "text": "例如，碳排放标准、可再生能源目标等政策，以及在国家自主贡献中承诺的减排路径和时限"
+        },
+        {
+          "label": "适用范围",
+          "text": "控制权法下，企业应当核算其所控制业务范围内的全部温室气体排放量"
+        },
+        {
+          "label": "适用范围",
+          "text": "企业应当针对范围三温室气体排放不同类别及其具体活动选择适当的核算方法"
         }
       ],
       "attach_only": false,
@@ -2577,30 +2589,30 @@
       "week": "第四周（25日—月末）"
     },
     {
-      "title": "关于宜都兴华化工有限公司200万吨/年磷石膏资源化综合利用项目产能置换方案...",
-      "url": "https://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gsgg/202612/t20261227_6154362.shtml",
-      "date_hint": "2026-12-27",
-      "date": "2026-12-27",
-      "doc_no": "",
-      "publisher": "湖北省经济和信息化厅",
-      "region": "湖北",
-      "level": "地方",
-      "source": "湖北省经信厅",
+      "title": "《〈企业可持续披露准则第1号——气候（试行）〉行业应用指南（第101号—第109号）》印发",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007550.htm",
+      "date_hint": "2026-12-28",
+      "date": "2026-12-28",
+      "doc_no": "财会〔2026〕27号",
+      "publisher": "财政部",
+      "region": "国家",
+      "level": "部委",
+      "source": "财政部",
       "nature": "正式发文",
       "type": "",
       "domains": [
-        "工业节能与综合利用"
+        "可持续披露ESG"
       ],
       "points": [],
-      "attach_only": true,
-      "note": "正文以 PDF/OFD 附件发布，无网页正文可摘抄；文号未在网页正文中体现，以正式文本为准",
+      "attach_only": false,
+      "note": "",
       "no": 25,
       "week": "第四周（25日—月末）"
     },
     {
       "title": "市场监管总局办公厅关于 征集2027年国家计量比对项目的函",
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jls/art/2026/art_64fc243b00384ff7ac55f9fdf59dcab7.html",
-      "date_hint": "2026-12-28",
+      "date_hint": "",
       "date": "2026-12-28",
       "doc_no": "",
       "publisher": "市场监管总局",
@@ -2727,6 +2739,106 @@
       "attach_only": false,
       "note": "文号未在网页正文中体现，以正式文本为准",
       "no": 29,
+      "week": "第四周（25日—月末）"
+    },
+    {
+      "title": "公布2027年新西兰羊毛和毛条、澳大利亚羊毛进口国别关税配额管理实施细则",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_0f3f1edf00b7468986b051660bc37c92.html",
+      "date_hint": "2026-12-30",
+      "date": "2026-12-30",
+      "doc_no": "",
+      "publisher": "商务部",
+      "region": "国家",
+      "level": "部委",
+      "source": "商务部",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "全国碳市场"
+      ],
+      "points": [
+        {
+          "label": "奖惩监管",
+          "text": "对其提交申请材料和信息的真实性承担主体责任，不得有任何隐瞒或提供虚假信息，经核查确定申报材料和信息不属实的，"
+        },
+        {
+          "label": "适用范围",
+          "text": "符合《自贸协定》原产地等有关规定的，可适用《自贸协定》协定税率"
+        },
+        {
+          "label": "适用范围",
+          "text": "若不符合《自贸协定》有关规定，则适用最惠国税率或普通税率"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 30,
+      "week": "第四周（25日—月末）"
+    },
+    {
+      "title": "关于公开征集温室气体自愿减排项目方法学建议的函",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261230_1192548.html",
+      "date_hint": "2026-12-30",
+      "date": "2026-12-30",
+      "doc_no": "环办便函〔2026〕441号",
+      "publisher": "生态环境部",
+      "region": "国家",
+      "level": "部委",
+      "source": "生态环境部",
+      "nature": "正式发文",
+      "type": "",
+      "domains": [
+        "CCER与碳信用"
+      ],
+      "points": [
+        {
+          "label": "目标任务",
+          "text": "提出的方法学建议应符合《温室气体自愿减排交易管理办法（试行）》要求，符合国家相关产业政策要求，体现绿色低碳技术发展趋势，有利于保护生态环境，有利于推动实现碳达峰碳中和目标，能够减少、避免温室气体排放或者实现温室气体清除"
+        },
+        {
+          "label": "其他要求",
+          "text": "所建议的方法学及额外性论证要求应当清晰、可操作、便于审定与核查，并确保案例项目产生的减排量真实、准确、保守"
+        },
+        {
+          "label": "奖惩监管",
+          "text": "不得对现有法律法规等规定负有强制温室气体减排义务的行业和领域提出方法学建议"
+        },
+        {
+          "label": "其他要求",
+          "text": "为贯彻落实中央办公厅、国务院办公厅《关于推进绿色低碳转型加强全国碳市场建设的意见》的有关要求，我部在开展方法学建议常态化征集的基础上，针对“能源输配储”“通用节能降碳”“制造业其他”等领域开展方法学建议公开征集和评估遴选，有关事项如下"
+        }
+      ],
+      "attach_only": false,
+      "note": "",
+      "no": 31,
+      "week": "第四周（25日—月末）"
+    },
+    {
+      "title": "福建省工业和信息化厅关于2026年第四批省级工业节能降碳和循环经济专项资金拟奖补项目的公示",
+      "url": "https://gxt.fujian.gov.cn/zwgk/gsgg/202612/t20261230_7275924.htm",
+      "date_hint": "2026-12-30",
+      "date": "2026-12-30",
+      "doc_no": "",
+      "publisher": "福建省工业和信息化厅",
+      "region": "福建",
+      "level": "地方",
+      "source": "福建省工信厅",
+      "nature": "公示/名单",
+      "type": "",
+      "domains": [
+        "节能降碳",
+        "工业节能与综合利用",
+        "循环经济"
+      ],
+      "points": [
+        {
+          "label": "目标任务",
+          "text": "根据《关于推动制造业绿色低碳发展的若干措施》（闽工信规〔2025〕5号）、《省级工业节能降碳和循环经济专项资金管理办法》（闽财规〔2024〕19号），经研究，拟将宁德新能源科技有限公司湖西园厂房高温热泵系统能效提升工程等15个项目列为2026年第…"
+        }
+      ],
+      "attach_only": false,
+      "note": "文号未在网页正文中体现，以正式文本为准",
+      "no": 32,
       "week": "第四周（25日—月末）"
     }
   ]
